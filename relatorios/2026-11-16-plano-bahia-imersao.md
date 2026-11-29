@@ -155,3 +155,14 @@ Aplicado via Windsor, por coordenada aproximada:
   BAHIA IMERSÃO - VIDEO 2 (1503895588283596) e VIDEO 3 (2196836107931305).
 - Cada anúncio agora tem 5 artes + 3 vídeos (8 mídias). As copies não mudaram.
 - 24/11: ESTADO PAIS&FUTEBOL R$35 → R$42; BAIRROS SSA R$25 → R$20.
+
+## 29/11: "aplica" (imersão fraca: R$1.040, 7 vendas, R$149; 0 vendas em 27–29/11)
+- **Pausado:** MELHORES BAIRROS SSA + LITORAL NORTE (R$303 / 1).
+- COMPRADORES QUENTES R$20 → **R$15** (R$261 / 1).
+- **Criado e ativo:** 1% DOS VIAJANTES - IMERSÃO - FLEX (120252675552320675), **R$25/dia**.
+  - Cópia do 1% do BAHIA NOV (R$1.042, 10 vendas, R$104): COMPRADORES VIAGENS GERAL + LAL 1%, estado BA,
+    Advantage+, relaxation. Término 19/12 às 07h.
+  - Anúncio IMERSÃO - FLEXÍVEL (COPY A) 120252675563220675 (5 artes + 3 vídeos).
+- ESTADO PAIS&FUTEBOL mantido em R$42 (R$480 / 5, R$96).
+- Total R$82/dia. 14/12: RMKT IMERSÃO R$30 (QUENTES fica em R$15). Previsão ≈ R$2.800 em 19/12.
+- Pedido à usuária: WhatsApp para aprovados/avaliados da seletiva Bahia 21/11; "em até 12x" no Sympla/copies.
