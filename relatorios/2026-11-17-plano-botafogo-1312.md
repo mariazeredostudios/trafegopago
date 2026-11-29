@@ -187,3 +187,15 @@ Total ≈ R$2.490. A COPY C (RMKT) sai: o INTERAÇÃO faz o papel de remarketing
 - Anúncio BOTA DEZ - FLEXÍVEL PAIS (COPY B) 120252612759640675: 8 artes + 2 vídeos, copy de pais
   (Disney Cup 2027, treinadores da base, Nilton Santos).
 - Descartado (a usuária negou): PAIS + VIAJANTES do Santos OUT.
+
+## 29/11: "aplica Bota" (custo de R$135 por venda)
+- Diagnóstico em 27/11: R$813, 6 vendas, R$135 (OUT/NOV a ~R$92). ESTADO AMBOS estava **pausado** desde 25/11
+  (não foi pausa minha), R$339 / 2 (R$169). Checkout → venda de 11% (Fla 23%, Sport 28%). 3ª seletiva em 7 semanas.
+- **Criado e ativo:** ESTADO HOMENS 18+ ADVANTAGE (BOTA NOV) - FLEX (120252675151060675), **R$30/dia**.
+  - Cópia do Estado_homens_18mais_advantage do BOTA NOV (R$1.130, 15 vendas, R$75): RJ estado, homens, 18–65,
+    Advantage+, exclui COMPRADORES BOTAFOGO 180D. Término 13/12 às 08h. Sem teto.
+  - Anúncio BOTA DEZ - FLEXÍVEL (COPY A) 120252675155780675 (mesmas 8 artes + 2 vídeos do ESTADO AMBOS).
+- PAIS + ALTO VALOR (BOTA OUT) R$30 → **R$38**; ABERTO BOTA R$30 → **R$25**; CARROSSEL R$15 (R$40 em 07/12).
+- ESTADO AMBOS segue pausado.
+- Verba: R$108/dia até 06/12; R$133/dia de 07 a 12/12. Fecha ≈ R$2.600 (limite R$2.600).
+- Pedido à usuária: conferir o Sympla 3656518 (pagamento, valor/lote, desconto de 50% das artes).
