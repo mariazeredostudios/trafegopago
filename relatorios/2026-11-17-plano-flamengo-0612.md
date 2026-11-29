@@ -128,3 +128,14 @@ Você já começou a inscrição. Falta só um passo para o seu filho estar em c
   - Obs.: a 1ª tentativa de criar o anúncio deu erro do Meta (código 2). Se aparecer um anúncio duplicado pausado
     nesse conjunto, é sobra dessa tentativa.
 - Verba do Fla segue R$143/dia (+ RMKT R$30 em 30/11). Limite R$2.600.
+
+## 29/11: meta de 70 inscritos (usuária: "estamos com 32, se vira")
+- 32 inscritos no domingo 29/11 (régua: 35 na segunda → ~70). Precisa de ~38 em 7 dias.
+- Aplicado:
+  - RJ ABERTO - FLEX R$48 → **R$60** (R$435 / 8 vendas, R$54).
+  - RMKT FLA - FLEX ligado **hoje** (era 30/11), R$30 → **R$40**; anúncio COPY C 120252488285860675 ativo.
+  - Ativos: PAIS + VIAJANTES R$65, RJ ABERTO R$60, RMKT R$40 = **R$165/dia**. Projeção ≈ R$2.450 de R$2.600.
+- 1% DOS VIAJANTES e PAIS + ALTO VALOR seguem pausados (pausados pela usuária / troca de 27/11).
+- Proposto (aguarda): limite R$2.600 → R$3.000 e religar PAIS + ALTO VALOR a R$40 (4 vendas no DEZ; R$65 no OUT).
+- Ações fora do Meta sugeridas: pedidos pendentes no Sympla, base de compradores do Fla (WhatsApp/e-mail),
+  stories/collab do Flamengo, corrigir o endereço duplicado no Sympla.
