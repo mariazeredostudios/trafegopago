@@ -112,3 +112,10 @@ São Paulo (cidade) + 40 km. Públicos = versões SP dos que mais venderam em Pa
   VIDEO 2 (2905529653166700). O arquivo tem data de gravação de 10/11. Se não foi substituído no Dropbox
   depois, os anúncios do Fla estão com um vídeo do Palmeiras. Aguardando a usuária conferir/aprovar a retirada.
 - 26/11: a usuária conferiu e confirmou que está tudo certo (Fla e Palmeiras SP). Nada alterado no Fla.
+
+## 29/11: Grêmio caro ("aplica gremio")
+- Ciclo 26–29/11: R$573, 3 vendas (R$191), 16 checkouts. CTR link 1,20%, conectividade 75% (ok); página →
+  checkout 5,8% (Palmeiras BSB ~14%): vazamento no Sympla.
+- **Pausado:** ESTADO PAIS & FUTEBOL - FLEX (R$160, 0 vendas).
+- 1% DOS VIAJANTES R$45 → **R$55**; RMKT + ENGAJAMENTO R$45 → **R$55**; COMPRADORES SYMPLA R$70 (mantido).
+- Total R$180/dia. Pedido à usuária: Sympla com "Disney Cup 2027", conferir valor e pagamento; inscritos para a régua 30/11.
