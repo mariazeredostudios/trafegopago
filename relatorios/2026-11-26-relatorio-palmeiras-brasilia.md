@@ -45,3 +45,5 @@ Referência: PALMEIRAS EXTERNA (Curitiba, out/26): R$137 por venda. Brasília es
 - RMKT - FLEX R$30 em 30/11 (como planejado).
 - Régua: segunda, 30/11 (35 inscritos → ~70).
 - 30/11: RMKT - FLEX (120252472052480675) e anúncio 120252472065810675 **ligados** (R$30/dia).
+- 30/11: **campanha PAUSADA** a pedido da usuária ("já estamos com 80"). Gasto ~R$1.810, 20 vendas Meta (R$90).
+  Saldo de ~R$690 redistribuído: +R$400 Flamengo (limite R$3.000) e +R$290 Botafogo (limite R$2.890).

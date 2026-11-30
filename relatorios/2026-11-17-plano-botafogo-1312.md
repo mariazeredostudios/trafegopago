@@ -199,3 +199,9 @@ Total ≈ R$2.490. A COPY C (RMKT) sai: o INTERAÇÃO faz o papel de remarketing
 - ESTADO AMBOS segue pausado.
 - Verba: R$108/dia até 06/12; R$133/dia de 07 a 12/12. Fecha ≈ R$2.600 (limite R$2.600).
 - Pedido à usuária: conferir o Sympla 3656518 (pagamento, valor/lote, desconto de 50% das artes).
+
+## 30/11: dinheiro do Palmeiras BSB (+R$290)
+- Limite R$2.600 → **R$2.890**.
+- PAIS + ALTO VALOR (BOTA OUT) R$38 → **R$48** (R$159 / 3, R$53); CARROSSEL R$15 → **R$20** (R$195 / 2);
+  ESTADO HOMENS (BOTA NOV) R$30 → **R$35**; ABERTO R$25 (R$378 / 2; redução aguarda ok).
+- Total R$128/dia; 07/12 CARROSSEL → R$45 (R$153/dia). Fecha ~R$2.850 em 13/12.

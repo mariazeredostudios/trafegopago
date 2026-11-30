@@ -139,3 +139,9 @@ Você já começou a inscrição. Falta só um passo para o seu filho estar em c
 - Proposto (aguarda): limite R$2.600 → R$3.000 e religar PAIS + ALTO VALOR a R$40 (4 vendas no DEZ; R$65 no OUT).
 - Ações fora do Meta sugeridas: pedidos pendentes no Sympla, base de compradores do Fla (WhatsApp/e-mail),
   stories/collab do Flamengo, corrigir o endereço duplicado no Sympla.
+
+## 30/11: dinheiro do Palmeiras BSB (+R$400)
+- Limite R$2.600 → **R$3.000**.
+- RJ ABERTO R$60 → **R$75** (R$505 / 11, R$46); RMKT FLA R$40 → **R$50**; PAIS + ALTO VALOR **religado a R$40**
+  (4 vendas no ciclo); PAIS + VIAJANTES mantido R$65 (R$205 / 1; pausa aguarda ok da usuária).
+- Total R$230/dia × ~6,3 dias ≈ R$1.450 → fecha ~R$2.900–3.000 em 06/12.
