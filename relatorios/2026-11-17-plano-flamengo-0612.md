@@ -145,3 +145,6 @@ Você já começou a inscrição. Falta só um passo para o seu filho estar em c
 - RJ ABERTO R$60 → **R$75** (R$505 / 11, R$46); RMKT FLA R$40 → **R$50**; PAIS + ALTO VALOR **religado a R$40**
   (4 vendas no ciclo); PAIS + VIAJANTES mantido R$65 (R$205 / 1; pausa aguarda ok da usuária).
 - Total R$230/dia × ~6,3 dias ≈ R$1.450 → fecha ~R$2.900–3.000 em 06/12.
+- 30/11 (correção, "ok, aplica"): PAIS + ALTO VALOR **pausado de novo** (a usuária tinha pedido para tirar em 27/11;
+  eu o religara sem pedido). RJ ABERTO R$75 → **R$90**. Total: RJ R$90 + RMKT R$50 + PAIS + VIAJANTES R$65 = R$205/dia.
+- Regra a partir de agora: antes de pausar por custo, cruzar com as vendas do Sympla (o Meta não registra todas).
