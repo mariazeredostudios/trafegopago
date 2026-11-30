@@ -60,3 +60,16 @@ link." Título: "É neste fim de semana: treino do Coxa".
 - Ativos: campanha, PAIS + ALTO VALOR R$40, 1% R$30, PAIS + VIAJANTES R$25 e os 3 anúncios (COPY A).
 - RMKT CORITIBA (R$30, COPY C): pausado até 14/12.
 - Controle: 01/12 primeira leitura (R$150 sem venda → pausar); 14/12 ligar o RMKT.
+
+## 30/11: socorro dos caros (usuária)
+- Paus​ei 1% e PAIS + VIAJANTES (0 vendas no Meta); a usuária pediu para **não pausar** ("foi o único que vendeu")
+  → os dois foram **religados** na hora (R$30 e R$25).
+- Pedido: "coloque no Coritiba os públicos que mais venderam recentemente… tem que ser venda NO CORITIBA".
+- Histórico do próprio Coritiba (jul–nov): Estado_homens_18mais_advantage do CORITIBA SETE = **9 vendas a R$69**
+  (melhor volume do clube); PAIS + ALTO VALOR NOV R$93; 1% NOV R$131; PAIS + VIAJANTES NOV R$144 / SET R$67;
+  MELHOR BAIRRO SETE R$121. Os 3 primeiros já estão na campanha.
+- **Criado e ativo:** ESTADO 18+ ADVANTAGE (CORITIBA SETE) - FLEX (120252693900510675), **R$25/dia**, Paraná,
+  homens e mulheres, Advantage+, término 19/12 08h. Anúncio COPY A 120252694023130675.
+- Criado e **mantido pausado** (não é público do Coritiba): CURITIBA+40 ABERTO (SPORT) - FLEX
+  (120252693702630675, anúncio 120252693821740675). Pode apagar.
+- Verba Coritiba: R$120/dia (PAIS 40, 1% 30, PAIS VIAJ 25, ESTADO 25). Revisar ritmo em 03/12 (saldo ~R$1.900).

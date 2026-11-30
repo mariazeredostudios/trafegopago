@@ -44,3 +44,4 @@ Referência: PALMEIRAS EXTERNA (Curitiba, out/26): R$137 por venda. Brasília es
 - PAIS + ALTO VALOR R$60 → R$45; 1% R$40 → R$50; BRASÍLIA + FUTEBOL R$30 → R$38. Total R$133/dia.
 - RMKT - FLEX R$30 em 30/11 (como planejado).
 - Régua: segunda, 30/11 (35 inscritos → ~70).
+- 30/11: RMKT - FLEX (120252472052480675) e anúncio 120252472065810675 **ligados** (R$30/dia).
