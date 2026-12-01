@@ -45,3 +45,5 @@ Mês: AGO R$2.911 / 46 (R$63); SET ~R$154; OUT ~R$130; NOV R$114.
 | **Total** | | **R$100** | **R$145** |
 - Sai: p1 ESTADO HOMENS 25+. Limite R$2.500 na campanha. Término 20/12 às 08h. Leitura 07/12; régua 14/12.
 - Aguardando: imagens e link do Sympla.
+- 01/12: link do Sympla: https://www.sympla.com.br/evento/treino-avaliativo-cruzeiro-ec-international--experience/3661129
+- 01/12: 5 artes recebidas e **canceladas pela usuária** (virão outras). Nada foi subido na conta.
