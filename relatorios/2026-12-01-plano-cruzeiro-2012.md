@@ -22,3 +22,26 @@ R$2.617 (passou R$117: campanha sem limite), 23 vendas, R$114. Por conjunto (26/
 | ESTADO HOMENS 25+ MG - FLEX (cópia do p1) | R$25 | R$25 |
 | **Total** | **R$120** | **R$155** |
 ≈ R$2.370 se começar em 02/12 (R$130 de folga). Régua: segunda, 14/12.
+
+## Revisão (01/12): usuária achou todos caros → SET/OUT/AGO
+| Conjunto | AGO | SET | OUT | NOV |
+|---|---|---|---|---|
+| PAIS_30A60_ | R$822 / 19 (**R$43**) | R$1.293 / 9 (R$144) | R$440 / 3 (R$147) | R$160 / 3 (R$53) |
+| 1% DOS VIAJANTES | R$162 / 5 (**R$32**) | R$308 / 2 (R$154) | R$455 / 4 (R$114) | R$43 / 0 |
+| p3 ESTADO AMBOS 18+ ADVANTAGE | R$275 / 4 (**R$69**) | R$247 / 1 | — | — |
+| p1 ESTADO HOMENS 25+ | R$974 / 12 (R$81) | — | R$1.974 / 15 (R$132) | R$168 / 2 |
+| p2 RMKT | R$260 / 3 (R$87) | R$110 / 0 | — | R$2.300 / 18 (R$128) |
+| PAIS + ALTO VALOR | — | R$198 / 2 (R$99) | — | — |
+Mês: AGO R$2.911 / 46 (R$63); SET ~R$154; OUT ~R$130; NOV R$114.
+
+## ESTRUTURA APROVADA (01/12, "ok estrutura")
+| Conjunto | Origem / segmentação | até 13/12 | 14–19/12 |
+|---|---|---|---|
+| PAIS 30A60 MG - FLEX | cópia do PAIS_30A60_ (120242443734050675): MG, 18–65, home+recent, Advantage+ desligado | R$35 | R$35 |
+| MELHOR PUBLICO - 1% DOS VIAJANTES MG - FLEX | COMPRADORES VIAGENS GERAL + LAL 1%, MG, Advantage+ | R$30 | R$30 |
+| ESTADO AMBOS 18+ ADVANTAGE MG - FLEX | cópia do p3 (120238894724180675): MG, 18–65, Advantage+ desligado | R$20 | R$20 |
+| PAIS + ALTO VALOR MG - FLEX | cópia de 120251292441680675 (30–60; Pais, Criação de filhos, Investimento, Bolsa, Dinheiro; alto valor; 4 status de pais; **tirar o comportamento "Indonesia" 6110446593183**) | R$15 | R$15 |
+| RMKT CRUZEIRO - FLEX (liga 14/12) | p2 sem "Cruzeiro - Compradores - 30D" (excluído) | — | R$45 |
+| **Total** | | **R$100** | **R$145** |
+- Sai: p1 ESTADO HOMENS 25+. Limite R$2.500 na campanha. Término 20/12 às 08h. Leitura 07/12; régua 14/12.
+- Aguardando: imagens e link do Sympla.
