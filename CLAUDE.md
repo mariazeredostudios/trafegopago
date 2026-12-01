@@ -162,3 +162,10 @@ final daquela seletiva em inscritos.
 O **nome do anúncio se repete entre os meses, mas o criativo muda todo mês**. Nunca conclua que
 um criativo é antigo ou está cansado pelo nome. Para avaliar fadiga, use frequência, CTR e
 Hook Rate.
+
+## Gasto por mês (pedido da usuária em 01/12/2026)
+
+Quando ela pedir "quanto o clube X gastou em <mês>", agrupar **pelo nome da campanha** (o mês da
+seletiva), e não pelo calendário. "BOTA NOV" é novembro inteiro, mesmo que tenha começado em outubro.
+Campanha sem mês no nome (ex.: MARIA [... QUANTITATIVO]) → separar pelos períodos em que rodou e
+atribuir à seletiva daquele período.
