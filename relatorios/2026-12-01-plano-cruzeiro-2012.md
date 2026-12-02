@@ -70,3 +70,9 @@ Campanha **CRUZEIRO DEZ 20/12** (120252727631280675), ABO. Término dos conjunto
   5fbd6b79…. A 9:16 colete com "27 de setembro" ficou de fora.
 - Pendente: ok das copies, limite de R$2.500, ativação (RMKT fica pausado até 14/12). Pixel no evento 3661129.
 - 02/12: a pedido da usuária, **"Parcele em até 12x" removido** das COPIES A e B nos 5 anúncios (update_ad).
+
+## 02/12: ATIVADA ("ativa")
+- Limite de gastos **R$2.500** ✅. Campanha, 4 conjuntos (PAIS 30A60 R$35, 1% R$30, ESTADO AMBOS R$20, PAIS + ALTO VALOR R$15)
+  e 4 anúncios (COPY A) ativos: **R$100/dia**. Término 20/12 às 08h.
+- RMKT CRUZEIRO (R$45, COPY B): conjunto e anúncio pausados até 14/12.
+- Controle: 07/12 primeira leitura (R$150 sem venda → cruzar com Sympla antes de pausar); 14/12 régua + ligar RMKT.
