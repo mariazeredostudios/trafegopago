@@ -83,3 +83,4 @@ link." Título: "É neste fim de semana: treino do Coxa".
   - **PAIS + ALTO VALOR R$40 → R$45**; **ESTADO 18+ (SETE) R$25 → R$45**. Total **R$90/dia**.
 - Pendente com a usuária: o que o pai ganha com o treino + preço; trocar o título no Sympla; collab do Coritiba.
   Depois: nova COPY A e RMKT antecipado; subir verba de novo para gastar o saldo (~R$1.745) até 19/12.
+- 02/12 ("aplica 55"): PAIS + ALTO VALOR e ESTADO 18+ (SETE) → **R$55/dia cada** (R$110/dia ≈ saldo ~R$1.745 até 19/12).
