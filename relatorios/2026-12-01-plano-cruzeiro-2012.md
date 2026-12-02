@@ -47,3 +47,6 @@ Mês: AGO R$2.911 / 46 (R$63); SET ~R$154; OUT ~R$130; NOV R$114.
 - Aguardando: imagens e link do Sympla.
 - 01/12: link do Sympla: https://www.sympla.com.br/evento/treino-avaliativo-cruzeiro-ec-international--experience/3661129
 - 01/12: 5 artes recebidas e **canceladas pela usuária** (virão outras). Nada foi subido na conta.
+- 02/12: novas artes recebidas (lote 1): 86 1:1 "três meninos + Jogue pelo Cruzeiro"; 87 1:1 colete/mapa "competição
+  internacional"; 88 1:1 foto camisa branca "competição internacional"; 89 9:16 três meninos + treino; 90 9:16
+  colete/mapa **"27 DE SETEMBRO" ❌ (não usar)**. Aguardando mais fotos.
