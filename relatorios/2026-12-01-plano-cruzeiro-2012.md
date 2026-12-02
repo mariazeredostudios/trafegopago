@@ -69,3 +69,4 @@ Campanha **CRUZEIRO DEZ 20/12** (120252727631280675), ABO. Término dos conjunto
 - 8 artes (1:1 ×3, 4:5 ×3, 9:16 ×2): d086095b…, a259320b…, 94e8efc3…, a8fa3823…, 3d381765…, b10ec94e…, e8b7fb6f…,
   5fbd6b79…. A 9:16 colete com "27 de setembro" ficou de fora.
 - Pendente: ok das copies, limite de R$2.500, ativação (RMKT fica pausado até 14/12). Pixel no evento 3661129.
+- 02/12: a pedido da usuária, **"Parcele em até 12x" removido** das COPIES A e B nos 5 anúncios (update_ad).
