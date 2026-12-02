@@ -73,3 +73,13 @@ link." Título: "É neste fim de semana: treino do Coxa".
 - Criado e **mantido pausado** (não é público do Coritiba): CURITIBA+40 ABERTO (SPORT) - FLEX
   (120252693702630675, anúncio 120252693821740675). Pode apagar.
 - Verba Coritiba: R$120/dia (PAIS 40, 1% 30, PAIS VIAJ 25, ESTADO 25). Revisar ritmo em 03/12 (saldo ~R$1.900).
+
+## 02/12: Coritiba caro (5 vendas reais no Sympla para ~R$755; sem venda desde 28/11)
+- Funil 24/11–01/12: CPM R$17,9, CTR link 1,27%, conectividade 79% (ok); Sympla → checkout **5%** (Palmeiras BSB ~14%).
+  Os 4 públicos travam no mesmo ponto: o problema é a página/oferta (título "Seletiva…" × anúncio "Não é uma seletiva
+  para a base"; benefício não explicado).
+- "Aplica" (deixar só os 2 melhores):
+  - **Pausados:** 1% DOS VIAJANTES (R$227, 0) e PAIS + VIAJANTES INTERNACIONAIS (R$193, 0; Sympla → checkout 2,4%).
+  - **PAIS + ALTO VALOR R$40 → R$45**; **ESTADO 18+ (SETE) R$25 → R$45**. Total **R$90/dia**.
+- Pendente com a usuária: o que o pai ganha com o treino + preço; trocar o título no Sympla; collab do Coritiba.
+  Depois: nova COPY A e RMKT antecipado; subir verba de novo para gastar o saldo (~R$1.745) até 19/12.
