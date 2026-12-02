@@ -50,3 +50,22 @@ Mês: AGO R$2.911 / 46 (R$63); SET ~R$154; OUT ~R$130; NOV R$114.
 - 02/12: novas artes recebidas (lote 1): 86 1:1 "três meninos + Jogue pelo Cruzeiro"; 87 1:1 colete/mapa "competição
   internacional"; 88 1:1 foto camisa branca "competição internacional"; 89 9:16 três meninos + treino; 90 9:16
   colete/mapa **"27 DE SETEMBRO" ❌ (não usar)**. Aguardando mais fotos.
+
+## 02/12: criado (tudo PAUSADO)
+Sympla 3661129: "Treino Avaliativo Cruzeiro EC International Experience", domingo 20/12, **16h às 18h** (todas as
+categorias; check-in 30 min antes), Sede Campestre, Rua das Canárias, 254, Santa Branca, BH. "Parcele em até 12x".
+Não mostra preço, idades, competição/destino nem "vagas limitadas". Formato anunciado no dia; 1 acompanhante por atleta.
+
+Campanha **CRUZEIRO DEZ 20/12** (120252727631280675), ABO. Término dos conjuntos 20/12 às 08h. MG. Exclui
+"Cruzeiro - Compradores - 30D" (120233341603330675) em todos.
+| Conjunto (id) | R$/dia | Anúncio |
+|---|---|---|
+| PAIS 30A60 MG - FLEX (120252727793470675), Advantage+ desligado | R$35 | COPY A 120252727811690675 |
+| MELHOR PUBLICO - 1% DOS VIAJANTES MG - FLEX (120252727795940675) | R$30 | COPY A 120252727825550675 |
+| ESTADO AMBOS 18+ ADVANTAGE MG - FLEX (120252727798390675), Advantage+ desligado | R$20 | COPY A 120252727829040675 |
+| PAIS + ALTO VALOR MG - FLEX (120252727804200675), sem o comportamento "Indonesia" | R$15 | COPY A 120252727831230675 |
+| RMKT CRUZEIRO - FLEX (120252727806830675), liga 14/12 | R$45 | COPY B 120252727836410675 |
+
+- 8 artes (1:1 ×3, 4:5 ×3, 9:16 ×2): d086095b…, a259320b…, 94e8efc3…, a8fa3823…, 3d381765…, b10ec94e…, e8b7fb6f…,
+  5fbd6b79…. A 9:16 colete com "27 de setembro" ficou de fora.
+- Pendente: ok das copies, limite de R$2.500, ativação (RMKT fica pausado até 14/12). Pixel no evento 3661129.
