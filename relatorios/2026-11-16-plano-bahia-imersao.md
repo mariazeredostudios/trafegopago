@@ -166,3 +166,12 @@ Aplicado via Windsor, por coordenada aproximada:
 - ESTADO PAIS&FUTEBOL mantido em R$42 (R$480 / 5, R$96).
 - Total R$82/dia. 14/12: RMKT IMERSÃO R$30 (QUENTES fica em R$15). Previsão ≈ R$2.800 em 19/12.
 - Pedido à usuária: WhatsApp para aprovados/avaliados da seletiva Bahia 21/11; "em até 12x" no Sympla/copies.
+
+## 06/12: "desliga o mais caro, mais dinheiro no mais barato" (R$1.691, 10 vendas Meta, R$169)
+- Desde 29/11: R$675, 33 checkouts, 3 vendas (checkout → venda 9%).
+- **Pausados:** 1% DOS VIAJANTES - IMERSÃO (R$193 / 1; sem venda desde 30/11) e COMPRADORES QUENTES (R$377 / 2;
+  sem venda desde 01/12, R$73 nos últimos 5 dias).
+- ESTADO_AMBOS_25MAIS_PAIS&FUTEBOL R$42 → R$55 (R$816 / 6, R$136): **aguardando aprovação no card da Windsor**.
+- Pesquisa de público novo (Bahia recente): Estado_homens_18mais_advantage OUT R$627 / 7 (**R$90**); ESTADO+18A44+ABERTO
+  NOV R$615 / 6 (R$103); COMPRADORES SYMPLA AGO R$53 / SET R$59 / OUT R$303; PAIS + ALTO VALOR AGO R$66 / NOV R$125.
+  Proposta: ESTADO HOMENS 18+ ADVANTAGE (BAHIA OUT) - FLEX, R$30/dia.
