@@ -148,3 +148,5 @@ Você já começou a inscrição. Falta só um passo para o seu filho estar em c
 - 30/11 (correção, "ok, aplica"): PAIS + ALTO VALOR **pausado de novo** (a usuária tinha pedido para tirar em 27/11;
   eu o religara sem pedido). RJ ABERTO R$75 → **R$90**. Total: RJ R$90 + RMKT R$50 + PAIS + VIAJANTES R$65 = R$205/dia.
 - Regra a partir de agora: antes de pausar por custo, cruzar com as vendas do Sympla (o Meta não registra todas).
+- 02/12: "aplica Fla" (RJ ABERTO R$90 → R$115; RMKT R$50 → R$65): a confirmação da mudança no RJ ABERTO foi
+  **negada pela usuária** na hora de executar → **nada aplicado**. Verbas seguiram RJ R$90, RMKT R$50, PAIS + VIAJANTES R$65.
