@@ -76,3 +76,12 @@ Campanha **CRUZEIRO DEZ 20/12** (120252727631280675), ABO. Término dos conjunto
   e 4 anúncios (COPY A) ativos: **R$100/dia**. Término 20/12 às 08h.
 - RMKT CRUZEIRO (R$45, COPY B): conjunto e anúncio pausados até 14/12.
 - Controle: 07/12 primeira leitura (R$150 sem venda → cruzar com Sympla antes de pausar); 14/12 régua + ligar RMKT.
+
+## 07/12: post viral no @iesportsbr
+- Post de 04/12 (arte "três meninos + Jogue pelo Cruzeiro", legenda "🦊 Já imaginou vestir as cores da Raposa em uma
+  competição fora do país…"): 989 curtidas, 34 comentários, 21 reposts, **457 compartilhamentos**. Sem apoio do Cruzeiro.
+- Leitura 02–06/12: R$442, 593 cliques (CTR 1,66%), 5 checkouts, 4 vendas Meta (R$111). 1% R$65, PAIS 30A60 R$77.
+  **LPV ≈ 0 → pixel NÃO estava na integração do Sympla (3661129)**; usuária vai colocar 8699470433453828.
+- **Criado (PAUSADO):** 1% DOS VIAJANTES MG - POST VIRAL (120252796796400675), não dinâmico, R$30/dia, mesmo público do 1%.
+  Falta o anúncio com o post existente: o conector oficial da Meta está desconectado e a Windsor não acha o ID do post do
+  Instagram. A usuária seleciona "Usar publicação existente" no Gerenciador ou manda o ID.
