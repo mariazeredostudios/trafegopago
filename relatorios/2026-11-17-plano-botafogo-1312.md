@@ -205,3 +205,14 @@ Total ≈ R$2.490. A COPY C (RMKT) sai: o INTERAÇÃO faz o papel de remarketing
 - PAIS + ALTO VALOR (BOTA OUT) R$38 → **R$48** (R$159 / 3, R$53); CARROSSEL R$15 → **R$20** (R$195 / 2);
   ESTADO HOMENS (BOTA NOV) R$30 → **R$35**; ABERTO R$25 (R$378 / 2; redução aguarda ok).
 - Total R$128/dia; 07/12 CARROSSEL → R$45 (R$153/dia). Fecha ~R$2.850 em 13/12.
+
+## 07/12: Botafogo rebaixado ("aplica Bota com copy nova")
+- Régua: **30 inscritos** na segunda da última semana → fecha ~55–60 (meta 70). Meta registra 15 vendas → pixel conta ~metade;
+  custo real ~R$65 por inscrito. Sem dinheiro extra (sobra Fla R$362 + Grêmio R$838 guardada).
+- **Copy nova (experiência, sem "Alvinegro de coração")** nos 3 flexíveis (ESTADO HOMENS 120252675155780675, PAIS 120252612759640675,
+  ABERTO 120252488681530675): "Uma experiência internacional que fica para a vida toda… Disney Cup 2027… É sobre o seu filho:
+  evoluir, conhecer outro país e jogar em outro nível." Título "Seu filho na Disney Cup 2027". CARROSSEL mantido (já era de experiência).
+- Verbas: CARROSSEL R$20 → **R$35**; ABERTO R$25 → **R$15**; PAIS (BOTA OUT) R$48 → **R$20**; ESTADO HOMENS **R$35**.
+- **Novo e ativo:** RMKT BOTA - FLEX (120252796602980675), **R$45/dia**, RJ: SITE BOTAFOGO, RMKT BOT 180D, VÍDEOBOT, VÍDEO BOTAFOGO,
+  RMKT IESPORTS 180D; exclui COMPRADORES BOTAFOGO 180D. Anúncio "É neste domingo, 13/12…" 120252796654460675.
+- Total **R$150/dia** ≈ saldo R$939 até 13/12 08h (limite R$2.890).
