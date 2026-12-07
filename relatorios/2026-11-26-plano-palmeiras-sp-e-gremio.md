@@ -119,3 +119,4 @@ São Paulo (cidade) + 40 km. Públicos = versões SP dos que mais venderam em Pa
 - **Pausado:** ESTADO PAIS & FUTEBOL - FLEX (R$160, 0 vendas).
 - 1% DOS VIAJANTES R$45 → **R$55**; RMKT + ENGAJAMENTO R$45 → **R$55**; COMPRADORES SYMPLA R$70 (mantido).
 - Total R$180/dia. Pedido à usuária: Sympla com "Disney Cup 2027", conferir valor e pagamento; inscritos para a régua 30/11.
+- 06/12: seletiva do Grêmio POA (05/12) realizada → **campanha GRÊMIO POA 05/12 PAUSADA** (a pedido da usuária).
