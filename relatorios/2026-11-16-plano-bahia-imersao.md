@@ -175,3 +175,12 @@ Aplicado via Windsor, por coordenada aproximada:
 - Pesquisa de público novo (Bahia recente): Estado_homens_18mais_advantage OUT R$627 / 7 (**R$90**); ESTADO+18A44+ABERTO
   NOV R$615 / 6 (R$103); COMPRADORES SYMPLA AGO R$53 / SET R$59 / OUT R$303; PAIS + ALTO VALOR AGO R$66 / NOV R$125.
   Proposta: ESTADO HOMENS 18+ ADVANTAGE (BAHIA OUT) - FLEX, R$30/dia.
+- 06/12 ("aprova e cria" + "cria o remarketing tb"):
+  - ESTADO_AMBOS_25MAIS_PAIS&FUTEBOL **R$42 → R$55** ✅.
+  - **Criado e ativo:** HOMENS 18+ ADVANTAGE SSA+40 (BAHIA OUT) - FLEX (120252796401910675), **R$30/dia**: cópia do
+    Estado_homens_18mais_advantage do BAHIA OUTUBRO (na verdade Salvador + 40 km, homens, Advantage+). Anúncio COPY A
+    120252796424360675.
+  - **Criado e ativo:** RMKT IMERSÃO - FLEX (120252796405060675), **R$20/dia**, BA: Bahia Pageview 30D/180D, RMKT BAHIA 180D,
+    VIDEOS BAHIA, PÚBLICOS TRÁFEGO PAGO BAHIA, RMKT IESPORTS 180D, Bahia Compradores 180D (sem exclusão de compradores:
+    quem fez a seletiva é público da imersão). Anúncio COPY C "Faltam poucos dias…" 120252796437710675.
+  - Total R$105/dia. Saldo ~R$1.100 → o limite de R$2.800 deve parar a campanha por volta de 17/12. Reavaliar em 10/12.
