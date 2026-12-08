@@ -37,3 +37,13 @@ Pedido em 08/12. Sympla 3673824: "SELETIVA FLAMENGO EF INTERNATIONAL", 23/01/202
   9:16 menino 6dafb6e5…, programa 1d4bc232…, treinadores fe9e0cbe…, urubu f12081cb….
   Com os 2 vídeos = 10 mídias (limite do flexível).
 - Aguardando: orçamento, data de início, PAIS + ALTO VALOR sim/não.
+
+## 08/12: decisão da usuária: R$2.500, começa hoje, teste barato com os 3 melhores; escalar o que vender
+Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 às 07h, RJ estado. Tudo PAUSADO até o ok.
+| Conjunto (id) | Origem | R$/dia | Anúncio |
+|---|---|---|---|
+| RJ ABERTO - FLEX (120252826492560675) | DEZ: 14 vendas, R$73 | R$15 | COPY B 120252826506910675 |
+| PAIS + ALTO VALOR - FLEX (120252826495010675) | OUT R$65 (11); DEZ R$121 | R$15 | COPY A 120252826526420675 |
+| RMKT FLA - FLEX (120252826499730675) | DEZ: 4 vendas, R$82 | R$15 | COPY C 120252826567610675 |
+- 8 artes + 2 vídeos em cada anúncio. Teste: R$45/dia. Primeira leitura ~15/12 (R$100 sem venda → cortar; o que vender → +20–30%).
+- Pendente: ok das copies, limite R$2.500, ativação. Pixel no evento 3673824.
