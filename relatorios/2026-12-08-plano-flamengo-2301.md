@@ -32,3 +32,8 @@ Pedido em 08/12. Sympla 3673824: "SELETIVA FLAMENGO EF INTERNATIONAL", 23/01/202
 - 08/12: vídeos conferidos (apresentadora iEsports em seletiva, coletes amarelos/treinador; sem marca de outro clube) e subidos:
   FLAMENGO JAN - VIDEO 1 (2651608105353934) e VIDEO 2 (2257897815070266).
 - As 4 artes 4:5 foram enviadas 2× no meio de turnos e **não ficaram salvas** → pedir reenvio isolado.
+- 08/12: 8 artes subidas (4:5 e 9:16 de: menino de colete azul, "O que o programa oferece?", treinadores, urubu):
+  4:5 menino 5e9f6737…, programa d1dd6b3c…, treinadores d8522cfc…, urubu 11f345c0…;
+  9:16 menino 6dafb6e5…, programa 1d4bc232…, treinadores fe9e0cbe…, urubu f12081cb….
+  Com os 2 vídeos = 10 mídias (limite do flexível).
+- Aguardando: orçamento, data de início, PAIS + ALTO VALOR sim/não.
