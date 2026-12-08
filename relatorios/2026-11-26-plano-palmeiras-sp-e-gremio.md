@@ -120,3 +120,10 @@ São Paulo (cidade) + 40 km. Públicos = versões SP dos que mais venderam em Pa
 - 1% DOS VIAJANTES R$45 → **R$55**; RMKT + ENGAJAMENTO R$45 → **R$55**; COMPRADORES SYMPLA R$70 (mantido).
 - Total R$180/dia. Pedido à usuária: Sympla com "Disney Cup 2027", conferir valor e pagamento; inscritos para a régua 30/11.
 - 06/12: seletiva do Grêmio POA (05/12) realizada → **campanha GRÊMIO POA 05/12 PAUSADA** (a pedido da usuária).
+
+## 08/12: Palmeiras SP, reta final para bater R$2.500 ("deixa só futebol + palmeiras e rmkt")
+- Ciclo até 08/12 (cache Windsor): R$1.585, 9 vendas no Meta (R$176). FUTEBOL R$531 / 6 (R$89); PAIS R$568 / 2 (R$284); 1% R$486 / 1 (pausado).
+- O RMKT não tinha rodado: o conjunto estava ativo, mas o anúncio COPY B seguia pausado desde 26/11.
+- **Pausado:** PAIS + ALTO VALOR - FLEX.
+- FUTEBOL + PALMEIRAS - FLEX R$70 → **R$90**; RMKT PALMEIRAS - FLEX R$30 → **R$110** + anúncio COPY B **ligado**.
+- Total R$200/dia × ~4,5 dias ≈ R$900 → fecha perto de R$2.480. Limite R$2.500 segura o teto.
