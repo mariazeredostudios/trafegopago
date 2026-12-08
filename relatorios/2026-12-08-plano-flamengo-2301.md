@@ -25,3 +25,7 @@ Pedido em 08/12. Sympla 3673824: "SELETIVA FLAMENGO EF INTERNATIONAL", 23/01/202
 | RMKT FLA - FLEX | — | R$45 |
 | **Total** | **R$75** (≈R$1.575) | **R$120** (≈R$840) |
 ≈ R$2.415. Régua: segunda 19/01.
+- 08/12: artes (lote 1, todas 9:16): 95 "Jogue pelo Flamengo International" (menino de colete azul, faixa Disney Cup 2027);
+  96 "O que o programa oferece?"; 97 "Represente o Flamengo International na Disney Cup em 2027" (treinadores);
+  98 "Seletiva – Jogue pelo Flamengo International" (urubu, 3 meninos de colete amarelo); 99 = **duplicata da 96** (mesmo arquivo).
+  Artes dizem **8 a 19 anos**, **Disney Cup 2027**, Centro de Futebol do Zico, 23 de janeiro.
