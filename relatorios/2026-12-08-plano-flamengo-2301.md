@@ -1,0 +1,27 @@
+# Plano Flamengo: seletiva 23/01/2027 (sábado), CFZ Recreio
+
+Pedido em 08/12. Sympla 3673824: "SELETIVA FLAMENGO EF INTERNATIONAL", 23/01/2027.
+- Horários: 2013–2019 das 08h às 09h45; 2007 (a partir de agosto) a 2012 das 10h às 12h. Check-in 30 min antes.
+- Local: CFZ - Centro de Futebol Zico, Av. Miguel Antônio Fernandes, 700, Recreio dos Bandeirantes (com estacionamento).
+- "VAGAS LIMITADAS!"; "Parcele em até 12x"; sem preço. Até 2 acompanhantes. Não cita competição/destino
+  ("caso aprovado, custos da viagem são do responsável"). Uniforme vermelho/branco/preto; proibido uniforme de outros clubes.
+
+## Base: FLAMENGO DEZ 06/12 (R$2.638, 27 vendas Meta, R$98)
+| Conjunto | Gasto | Vendas | Custo/venda | FLA OUT |
+|---|---|---|---|---|
+| RJ ABERTO - FLEX | R$1.027 | 14 | **R$73** | R$91 (7) |
+| RMKT FLA - FLEX | R$327 | 4 | R$82 | — |
+| PAIS + ALTO VALOR - FLEX | R$482 | 4 | R$121 | **R$65 (11)** |
+| PAIS + VIAJANTES INTERNACIONAIS - FLEX | R$587 | 4 | R$147 | — |
+| 1% DOS VIAJANTES - FLEX | R$215 | 1 | R$215 | R$63 (5) |
+
+## Proposta (aguardando: orçamento, artes, competição, data de início)
+- Início sugerido: **26/12** (≈4 semanas). Seletiva anterior foi 06/12: 3 semanas de descanso do público (lição do Bota em julho).
+- Término 23/01 às 07h. Limite na campanha. Excluir compradores do Fla dos últimos 30 dias.
+| Conjunto | 26/12–15/01 | 16–22/01 |
+|---|---|---|
+| RJ ABERTO - FLEX | R$45 | R$45 |
+| PAIS + ALTO VALOR - FLEX (OUT R$65; usuária tirou em 27/11 → confirmar) | R$30 | R$30 |
+| RMKT FLA - FLEX | — | R$45 |
+| **Total** | **R$75** (≈R$1.575) | **R$120** (≈R$840) |
+≈ R$2.415. Régua: segunda 19/01.
