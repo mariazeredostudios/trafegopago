@@ -29,3 +29,6 @@ Pedido em 08/12. Sympla 3673824: "SELETIVA FLAMENGO EF INTERNATIONAL", 23/01/202
   96 "O que o programa oferece?"; 97 "Represente o Flamengo International na Disney Cup em 2027" (treinadores);
   98 "Seletiva – Jogue pelo Flamengo International" (urubu, 3 meninos de colete amarelo); 99 = **duplicata da 96** (mesmo arquivo).
   Artes dizem **8 a 19 anos**, **Disney Cup 2027**, Centro de Futebol do Zico, 23 de janeiro.
+- 08/12: vídeos conferidos (apresentadora iEsports em seletiva, coletes amarelos/treinador; sem marca de outro clube) e subidos:
+  FLAMENGO JAN - VIDEO 1 (2651608105353934) e VIDEO 2 (2257897815070266).
+- As 4 artes 4:5 foram enviadas 2× no meio de turnos e **não ficaram salvas** → pedir reenvio isolado.
