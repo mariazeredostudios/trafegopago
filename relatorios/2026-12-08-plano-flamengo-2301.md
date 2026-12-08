@@ -39,7 +39,7 @@ Pedido em 08/12. Sympla 3673824: "SELETIVA FLAMENGO EF INTERNATIONAL", 23/01/202
 - Aguardando: orçamento, data de início, PAIS + ALTO VALOR sim/não.
 
 ## 08/12: decisão da usuária: R$2.500, começa hoje, teste barato com os 3 melhores; escalar o que vender
-Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 às 07h, RJ estado. Tudo PAUSADO até o ok.
+Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 às 07h, RJ estado. Tudo PAUSADO até o ok. **ATIVADO em 08/12** (ok da usuária): limite R$2.500, campanha, 3 conjuntos e 3 anúncios ligados. Leitura do teste ~15/12: escalar 20–30% o que vender (cruzar com o Sympla).
 | Conjunto (id) | Origem | R$/dia | Anúncio |
 |---|---|---|---|
 | RJ ABERTO - FLEX (120252826492560675) | DEZ: 14 vendas, R$73 | R$15 | COPY B 120252826506910675 |
