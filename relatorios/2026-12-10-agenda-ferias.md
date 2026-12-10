@@ -6,7 +6,10 @@
 - Sport 3677619: título "Imersão" x anúncio "Treino Aberto"; informar o preço.
 - Grêmio: 17 locais "a confirmar" (página do mapa).
 - Botafogo 24/01 (Sympla 3673791): verba e artes (sem isso não sobe).
-- Quem aprova mudanças de verba durante as férias.
+
+## Aprovação durante as férias (decidido em 10/12)
+- **A usuária aprova pelo celular** quando chegar cada lembrete. Em todo lembrete: mandar notificação no celular
+  (PushNotification) com 1 linha do que precisa de ok, e o resumo completo no chat. Nada de subir/ligar verba sem o ok dela.
 
 ## Propostas de 10/12 aguardando "aplica"
 - Cruzeiro: 1% DOS VIAJANTES MG R$30→38; PAIS 30A60 MG R$35→45.
