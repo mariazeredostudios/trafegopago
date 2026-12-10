@@ -28,3 +28,12 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
 ## Sympla
 - 3673774: https://www.sympla.com.br/evento/seletiva-grEmio-experience/3673774 (publicado; 30/01/2027 08h–10h).
 - Início sugerido: 31/12 (30 dias), ~R$80/dia (COMPRADORES R$45 + ESTADO R$35); última semana ~R$100/dia.
+
+## 10/12: decisão "já pega de agora" + criação (PAUSADO, aguardando artes)
+- Início imediato (51 dias). R$2.500 / 51 ≈ R$49/dia.
+- Campanha **GRÊMIO JAN 30/01** (120252863253640675): Vendas, ABO, limite **R$2.500**.
+- **COMPRADORES SYMPLA - FLEX** (120252863280700675): **R$27/dia**, RS, 4 públicos personalizados (relaxation ligado).
+- **ESTADO PAIS & FUTEBOL - FLEX** (120252863281430675): **R$20/dia**, RS, 25–65.
+- Todos: pixel 8699470433453828 (Compra), 7d clique / 1d visualização, criativo dinâmico, término 30/01/2027 às 07h.
+- R$47/dia × 51 ≈ R$2.400; sobra ~R$100 para reforçar a última semana (23–29/01), mais o que for cortado na leitura.
+- Falta: artes → anúncios (copy sem "inter…") → ok → ativar.
