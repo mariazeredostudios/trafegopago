@@ -72,3 +72,9 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
 - Leituras: 21/12 (~R$300 por conjunto) e 04/01. Frequência do qualificado: atenção acima de 2,5.
 - Correção da usuária: 1% DOS VIAJANTES = lookalike de quem comprou a VIAGEM (R$20 mil); COMPRADORES SYMPLA = só a seletiva (R$100).
   Proposta: colocar o 1% DOS VIAJANTES dentro do QUALIFICADO (locais + 1% + alto valor + pais, Advantage+ ligado).
+- 10/12 (aplicado): conjunto 120252863280700675 virou **ABERTO: COMPRADORES SYMPLA + PAIS & FUTEBOL RS - FLEX**
+  (RS, 25–65, 4 públicos personalizados + pais/futebol como sugestão, Advantage+), verba **R$30/dia**. Ainda com o anúncio COPY B.
+- Qualificado (120252863281430675, hoje "ESTADO PAIS & FUTEBOL"): a converter em LOCAIS + 1% VIAJANTES + ALTO VALOR + PAIS a **R$40/dia**.
+  Busca de bairros interrompida pela usuária. Chaves já achadas (RS): Moinhos de Vento 2775511; Mont'serrat 2785951;
+  Bela Vista e Petrópolis têm várias chaves no RS (conferir qual é a de POA).
+- Total previsto: R$70/dia até 21/12 (~R$770); depois ~R$44/dia, cortando o pior em 21/12.
