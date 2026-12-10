@@ -62,3 +62,11 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
   | CIDADE + 25+ PAIS & FUTEBOL | R$1.047 | 14 | **R$75** | 69 |
   | CIDADE + HOMENS 18–44 | R$1.572 | 19 | **R$83** | 97 |
   | COMPRADORES SYMPLA | R$149 | 0 | — | 5 |
+
+## 10/12: nova estrutura de teste (decisão da usuária)
+- **QUALIFICADO: MELHORES LOCAIS + ALTO VALOR + PAIS - FLEX** (R$27): bairros nobres + pinos (escolas, shoppings,
+  clubes, condomínios de luxo, cursos de inglês) em POA; 30–60; sugestões: bens de alto valor + pais 9–17.
+  **Sem praias** (usuária: "nem coloca praias").
+- **ABERTO: COMPRADORES + PAIS & FUTEBOL RS - FLEX** (R$20): RS, Advantage+, compradores Grêmio/Sympla + semelhantes + pais/futebol.
+- Os 2 conjuntos já criados (nunca rodaram) serão convertidos. COPY A nos dois.
+- Leituras: 21/12 (~R$300 por conjunto) e 04/01. Frequência do qualificado: atenção acima de 2,5.
