@@ -70,3 +70,5 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
 - **ABERTO: COMPRADORES + PAIS & FUTEBOL RS - FLEX** (R$20): RS, Advantage+, compradores Grêmio/Sympla + semelhantes + pais/futebol.
 - Os 2 conjuntos já criados (nunca rodaram) serão convertidos. COPY A nos dois.
 - Leituras: 21/12 (~R$300 por conjunto) e 04/01. Frequência do qualificado: atenção acima de 2,5.
+- Correção da usuária: 1% DOS VIAJANTES = lookalike de quem comprou a VIAGEM (R$20 mil); COMPRADORES SYMPLA = só a seletiva (R$100).
+  Proposta: colocar o 1% DOS VIAJANTES dentro do QUALIFICADO (locais + 1% + alto valor + pais, Advantage+ ligado).

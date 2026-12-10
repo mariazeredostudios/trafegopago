@@ -169,3 +169,11 @@ Quando ela pedir "quanto o clube X gastou em <mês>", agrupar **pelo nome da cam
 seletiva), e não pelo calendário. "BOTA NOV" é novembro inteiro, mesmo que tenha começado em outubro.
 Campanha sem mês no nome (ex.: MARIA [... QUANTITATIVO]) → separar pelos períodos em que rodou e
 atribuir à seletiva daquele período.
+
+## Diferença entre os públicos de compradores (aviso da usuária em 10/12/2026)
+
+- **1% DOS VIAJANTES / MELHOR PUBLICO - 1% DOS VIAJANTES** = semelhante (lookalike) de quem **comprou a
+  viagem** (~R$20.000 investidos). É o público **qualificado** (tem perfil para pagar a viagem).
+- **COMPRADORES SYMPLA** = quem **só pagou a seletiva** (R$100). É público **aberto/quente**, não qualificado.
+- Nunca tratar COMPRADORES SYMPLA como "qualificado". Ao julgar o 1%, lembrar que ele pode vender menos
+  inscrições de R$100 e mais viagens.
