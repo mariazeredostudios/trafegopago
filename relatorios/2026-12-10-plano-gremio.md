@@ -23,4 +23,4 @@ Copy sem nenhuma palavra começando com "inter". Grêmio não tem orgânico (100
 - Excluir compradores da seletiva de 05/12 (ver exclusão disponível).
 
 ## Pendente
-Data, cidade, link do Sympla, verba, artes.
+Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade saem dele) e artes.
