@@ -47,3 +47,9 @@ Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 �
 | RMKT FLA - FLEX (120252826499730675) | DEZ: 4 vendas, R$82 | R$15 | COPY C 120252826567610675 |
 - 8 artes + 2 vídeos em cada anúncio. Teste: R$45/dia. Primeira leitura ~15/12 (R$100 sem venda → cortar; o que vender → +20–30%).
 - Pendente: ok das copies, limite R$2.500, ativação. Pixel no evento 3673824.
+
+## 10/12: verba do teste dobrada (pedido da usuária: "coloca 30 em cada um")
+- Antes: R$93 em ~2 dias, 0 vendas, 3 checkouts (1 por conjunto).
+- RJ ABERTO, PAIS + ALTO VALOR e RMKT FLA: R$15 → **R$30/dia** cada (R$90/dia).
+- Projeção: R$90/dia × 44 dias ≈ R$3.960 > limite de R$2.500 (acabaria ~05/01). Rebalancear na leitura de 15/12
+  (cortar o que não vender), guardando verba para a última semana (16–22/01).
