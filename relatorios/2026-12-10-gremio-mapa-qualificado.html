@@ -1,0 +1,161 @@
+<title>Mapa Qualificado Grêmio</title>
+<meta name="claude:search" content="Plano de segmentação geográfica para anúncios do Meta: 27 pinos com raio sobre bairros nobres, escolas, clubes, shoppings e condomínios de Porto Alegre e região metropolitana, com mapa, estrutura de conjuntos, divisão de verba e indicadores. Parece uma ficha técnica de mídia com mapa de pontos e tabelas.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: briefing de mídia para o gestor de tráfego
+   IDEA ficha técnica de mídia com o mapa de pinos, como um plano de cobertura
+   PICTURE mapa em escala real: 27 pinos com raio verdadeiro, coloridos por núcleo, anéis de distância a partir do CT
+   COLOUR branco, tinta preta, azul Grêmio #0b84c6 dominante, preto como apoio, âmbar só para "a confirmar"
+   TYPE Barlow Condensed (letra das artes) + Inter
+   LAYOUT laptop: título + números à esquerda, mapa grande à direita; celular: título, mapa, números */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#111418,#e8eef3);--mut:light-dark(#5b6673,#9aa7b3);--line:light-dark(#dfe5ea,#24303b);--soft:light-dark(#eef6fb,#13202b);--blue:light-dark(#0b84c6,#3aa9e6);--blk:light-dark(#111418,#e8eef3);--warn:light-dark(#b45309,#f0a54a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--blue);color:#fff;padding-block:10px;font:600 14px/1.3 Inter,sans-serif}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:12px}
+.lead{font-size:17px;max-width:62ch;margin:12px 0 20px}
+.first{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.first{grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);align-items:stretch}}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kpi{border-top:3px solid var(--blue);padding-top:8px}
+.kpi b{display:block;font:700 clamp(30px,4vw,40px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--mut);font-size:14px}
+.fig{position:relative;min-height:440px;border:1px solid var(--line);border-radius:6px;background:var(--soft)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--soft);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.cols{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mut);border-bottom:2px solid var(--ink);padding:8px 8px 6px}
+td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.bar div{height:14px;border-radius:2px}
+.warn{color:var(--warn);font-weight:600}
+ul{padding-left:20px;margin:0}li{margin:4px 0}
+.note{font-size:14px;color:var(--mut)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:600}.fig{min-height:360px}}
+</style>
+
+<div class="strip band" style="padding-block:10px"><div class="wrap">Grêmio Experience · seletiva 30/01/2027, CT Parque Cristal · campanha GRÊMIO JAN 30/01 · versão de 10/12/2026</div></div>
+
+<section class="band"><div class="wrap first">
+  <div>
+    <h1>27 pinos cobrem as famílias de alto padrão de Porto Alegre e região, sem o litoral</h1>
+    <p class="lead">A sua lista virou 27 pinos com raio de 1 a 1,5 km, agrupados em 7 núcleos. Proposta: dividir o conjunto qualificado em <b>POA</b> (núcleos 1–3) e <b>Metro</b> (núcleos 4–7), mantendo o aberto no RS. Quem compra a viagem é medido pelo campo "cidade/bairro" no Sympla, porque o Meta não mostra resultado por pino.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+  <div>
+    <div class="fig" id="map" role="img" aria-label="Mapa dos 27 pinos em escala, coloridos por núcleo, com anéis de 10, 25 e 50 km a partir do CT Cristal"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap cols">
+  <div>
+    <h2>Estrutura: 3 conjuntos, R$70/dia até 21/12</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Conjunto</th><th>Onde e quem</th><th>R$/dia</th></tr></thead><tbody>
+      <tr><td data-l="Conjunto"><b>QUALIFICADO POA</b></td><td data-l="Onde e quem">pinos P01–P17 · sugestões: 1% dos viajantes, alto valor, pais 9–17 · Advantage+</td><td class="n" data-l="R$/dia">28</td></tr>
+      <tr><td data-l="Conjunto"><b>QUALIFICADO METRO</b></td><td data-l="Onde e quem">pinos P18–P27 (Canoas, Gravataí, Cachoeirinha, Vale dos Sinos, Eldorado, Viamão) · mesmas sugestões</td><td class="n" data-l="R$/dia">12</td></tr>
+      <tr><td data-l="Conjunto"><b>ABERTO RS</b></td><td data-l="Onde e quem">RS inteiro · compradores Grêmio/Sympla + semelhantes + pais e futebol · Advantage+</td><td class="n" data-l="R$/dia">30</td></tr>
+      <tr><td data-l="Conjunto">RMKT (depois)</td><td data-l="Onde e quem">só na última semana (23–29/01), se sobrar verba</td><td class="n" data-l="R$/dia">—</td></tr>
+    </tbody></table></div>
+    <p class="note">Em 21/12 corta-se o conjunto mais caro; a partir daí a verba cai para ~R$44/dia para fechar em R$2.500.</p>
+  </div>
+  <div>
+    <h2>Divisão da verba qualificada por núcleo</h2>
+    <div id="split"></div>
+    <p class="note">Guia de peso. Dentro de um conjunto o Meta distribui sozinho entre os pinos; a divisão real só é controlada entre POA (70%) e Metro (30%).</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Lista final de pinos para o Meta</h2>
+  <p class="note">Tipo de local: "pessoas que moram ou estiveram recentemente". Raio mínimo do Meta: 1 km. Pinos vizinhos já foram fundidos para não sobrepor.</p>
+  <div class="scroll"><table class="stack" id="pins"><thead><tr><th>Pino</th><th>Núcleo</th><th>Prioridade</th><th>Lat</th><th>Long</th><th>Raio</th><th>Até o CT</th><th>Cobre</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>Estabelecimentos: endereço, CEP e coordenada</h2>
+  <p class="note">Fonte: OpenStreetMap, consultado em 10/12/2026. Os marcados <span class="warn">a confirmar</span> não foram achados com segurança: confira o endereço antes de virarem pino próprio. A maioria já está dentro de um pino de bairro.</p>
+  <div class="scroll"><table class="stack" id="places"><thead><tr><th>Local</th><th>Tipo</th><th>Núcleo</th><th>Endereço</th><th>CEP</th><th>Lat, long</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div>
+    <h2>Como medir cada região</h2>
+    <div class="scroll"><table><thead><tr><th>Indicador</th><th>Onde ver</th><th>Referência</th></tr></thead><tbody>
+      <tr><td>CTR do link</td><td>Meta, por conjunto</td><td class="n">≥ 1,0%</td></tr>
+      <tr><td>Visita ÷ clique</td><td>Meta</td><td class="n">≥ 70%</td></tr>
+      <tr><td>Checkout ÷ visita</td><td>Meta + Sympla</td><td class="n">≥ 10%</td></tr>
+      <tr><td>Custo por inscrição</td><td>Meta × Sympla</td><td class="n">≤ R$150 qualif.</td></tr>
+      <tr><td>Inscritos por bairro/cidade</td><td>campo no Sympla</td><td class="n">—</td></tr>
+      <tr><td>Viagens fechadas</td><td>comercial, por inscrito</td><td class="n">o que decide</td></tr>
+      <tr><td>ROAS</td><td>receita das viagens ÷ gasto</td><td class="n">—</td></tr>
+    </tbody></table></div>
+    <p class="note">Referências da conta: Grêmio fez R$105–138 por inscrição nos últimos 3 meses. No qualificado, custo por inscrição um pouco maior não significa perda.</p>
+  </div>
+  <div>
+    <h2>Regras e limites</h2>
+    <ul>
+      <li>O Meta não segmenta "quem frequenta a escola X" com precisão: o pino pega quem mora ou passou na área do raio.</li>
+      <li>Com Advantage+ ligado, idade máxima abaixo de 65 só entra como sugestão (usamos 30–60).</li>
+      <li>Litoral fora. O CT fica no Cristal (P12), a 0,4 km do BarraShoppingSul.</li>
+      <li>Vale dos Sinos fica a 36–49 km do CT: entra com peso baixo e copy que cite a viagem curta.</li>
+      <li>Anúncio só para adultos (pais e responsáveis). Nenhum dado de criança, lista de alunos ou morador.</li>
+      <li>Gostar de futebol ou do Grêmio não indica renda: esse sinal fica só no aberto.</li>
+      <li>Pôr no Sympla os campos "cidade/bairro" e "como conheceu", para ligar inscrição e viagem à região.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>Falta confirmar</h2>
+  <ul id="todo"></ul>
+</div></section>
+
+<script>
+{
+const D={"pins": [{"nucleo": "N1", "prio": "Máxima", "nome": "P01 Iguatemi · Jardim Europa", "lat": -30.0248, "lon": -51.16, "raio": 1.2, "ref": "Shopping Iguatemi, Bourbon Country, Viva Open Mall, Parque Germânia, prédios de luxo do Jardim Europa", "dist": 11.1}, {"nucleo": "N1", "prio": "Máxima", "nome": "P02 Boa Vista · Country Club", "lat": -30.0262, "lon": -51.1732, "raio": 1.2, "ref": "Porto Alegre Country Club, Colégio Anchieta, Província de São Pedro, Monteiro Lobato", "dist": 10.0}, {"nucleo": "N1", "prio": "Máxima", "nome": "P03 Três Figueiras · Chácara das Pedras", "lat": -30.034, "lon": -51.168, "raio": 1.3, "ref": "Colégio Farroupilha, Terrazzas D'Anchieta, Le Tresor, casas de alto padrão", "dist": 9.8}, {"nucleo": "N1", "prio": "Alta", "nome": "P04 Jardim do Salso · Central Parque", "lat": -30.0503, "lon": -51.1685, "raio": 1.0, "ref": "condomínios verticais novos", "dist": 8.8}, {"nucleo": "N2", "prio": "Máxima", "nome": "P05 Moinhos de Vento", "lat": -30.0245, "lon": -51.2015, "raio": 1.2, "ref": "Moinhos Shopping, Padre Chagas, Parcão, Pátio 24, União (Moinhos), Leopoldina Juvenil, Zaffari", "dist": 8.4}, {"nucleo": "N2", "prio": "Máxima", "nome": "P06 Mont'Serrat · Auxiliadora", "lat": -30.0245, "lon": -51.1905, "raio": 1.0, "ref": "restaurantes, público empresarial", "dist": 9.0}, {"nucleo": "N2", "prio": "Máxima", "nome": "P07 Bela Vista · Petrópolis", "lat": -30.04, "lon": -51.188, "raio": 1.5, "ref": "Praça da Encol, União (Alto Petrópolis e Petrópole), Cyrela by Pininfarina, The Arch", "dist": 7.9}, {"nucleo": "N2", "prio": "Alta", "nome": "P08 Rio Branco · Israelita", "lat": -30.037, "lon": -51.2, "raio": 1.0, "ref": "Colégio Israelita", "dist": 7.4}, {"nucleo": "N2", "prio": "Alta", "nome": "P09 Higienópolis · Pastor Dohms · SOGIPA", "lat": -30.012, "lon": -51.186, "raio": 1.0, "ref": "Colégio Pastor Dohms, SOGIPA", "dist": 10.4}, {"nucleo": "N2", "prio": "Alta", "nome": "P10 Independência · Rosário", "lat": -30.0305, "lon": -51.218, "raio": 1.0, "ref": "Colégio Marista Rosário", "dist": 7.1}, {"nucleo": "N2", "prio": "Alta", "nome": "P11 Menino Deus", "lat": -30.0557, "lon": -51.224, "raio": 1.0, "ref": "bairro tradicional; Cultura Inglesa (a confirmar)", "dist": 4.3}, {"nucleo": "N3", "prio": "Alta", "nome": "P12 Cristal · BarraShoppingSul · Pontal", "lat": -30.086, "lon": -51.246, "raio": 1.2, "ref": "BarraShoppingSul, Pontal, Leonardo da Vinci Beta (local da seletiva)", "dist": 0.4}, {"nucleo": "N3", "prio": "Máxima", "nome": "P13 Tristeza · Vila Assunção", "lat": -30.105, "lon": -51.256, "raio": 1.2, "ref": "Paseo Zona Sul, mansões", "dist": 2.0}, {"nucleo": "N3", "prio": "Máxima", "nome": "P14 Vila Conceição · Pedra Redonda", "lat": -30.124, "lon": -51.247, "raio": 1.2, "ref": "Colégio João Paulo I, residências exclusivas", "dist": 4.0}, {"nucleo": "N3", "prio": "Alta", "nome": "P15 Ipanema", "lat": -30.139, "lon": -51.224, "raio": 1.0, "ref": "casas à beira do Guaíba", "dist": 6.1}, {"nucleo": "N3", "prio": "Máxima", "nome": "P16 Alphaville Porto Alegre", "lat": -30.1259, "lon": -51.1892, "raio": 1.0, "ref": "condomínio horizontal", "dist": 7.1}, {"nucleo": "N3", "prio": "Máxima", "nome": "P17 Belém Novo · Terra Ville", "lat": -30.1932, "lon": -51.1701, "raio": 1.5, "ref": "Terra Ville Golf Club, condomínios horizontais", "dist": 13.9}, {"nucleo": "N4", "prio": "Alta", "nome": "P18 Canoas · Marechal Rondon · ParkShopping", "lat": -29.915, "lon": -51.167, "raio": 1.5, "ref": "ParkShopping Canoas, Leonardo da Vinci Canoas, Jardim do Lago (a confirmar)", "dist": 20.8}, {"nucleo": "N4", "prio": "Alta", "nome": "P19 Canoas · N. Sra. das Graças", "lat": -29.9304, "lon": -51.171, "raio": 1.0, "ref": "bairro de alto padrão", "dist": 19.1}, {"nucleo": "N5", "prio": "Máxima", "nome": "P20 Alphaville Gravataí", "lat": -29.9149, "lon": -51.0179, "raio": 1.5, "ref": "condomínio horizontal", "dist": 29.4}, {"nucleo": "N5", "prio": "Máxima", "nome": "P21 Cachoeirinha · City Park · Villagio Firenze", "lat": -29.918, "lon": -51.106, "raio": 1.2, "ref": "condomínios", "dist": 23.4}, {"nucleo": "N6", "prio": "Média", "nome": "P22 Novo Hamburgo · Hamburgo Velho · Vila Rosa", "lat": -29.68, "lon": -51.124, "raio": 1.5, "ref": "Colégio Santa Catarina, Marista Pio XII", "dist": 47.0}, {"nucleo": "N6", "prio": "Média", "nome": "P23 São Leopoldo · Morro do Espelho", "lat": -29.777, "lon": -51.139, "raio": 1.0, "ref": "Colégio Sinodal, Tênis Clube", "dist": 36.2}, {"nucleo": "N6", "prio": "Média", "nome": "P24 Estância Velha · Horizon", "lat": -29.6707, "lon": -51.183, "raio": 1.0, "ref": "Horizon Clube Residencial", "dist": 46.9}, {"nucleo": "N6", "prio": "Média", "nome": "P25 Campo Bom · 25 de Julho", "lat": -29.6855, "lon": -51.0447, "raio": 1.0, "ref": "bairro nobre", "dist": 48.9}, {"nucleo": "N7", "prio": "Média", "nome": "P26 Eldorado do Sul · Ponta da Figueira", "lat": -30.0358, "lon": -51.3071, "raio": 1.5, "ref": "Península Ponta da Figueira, Sans Souci", "dist": 8.1}, {"nucleo": "N7", "prio": "Média", "nome": "P27 Viamão · Cantegril · Buena Vista", "lat": -30.073, "lon": -51.061, "raio": 1.2, "ref": "condomínios", "dist": 18.1}], "places": [{"nucleo": "N2", "cat": "Escola", "nome": "Pan American School", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N1", "cat": "Escola", "nome": "Colégio Anchieta", "end": "Rua Valdir Antônio Lopes, Três Figueiras, Porto Alegre", "cep": "91330-000", "lat": -30.02998, "lon": -51.17555, "st": "ok"}, {"nucleo": "N1", "cat": "Escola", "nome": "Colégio Farroupilha", "end": "Rua Carlos Huber 425, Três Figueiras, Porto Alegre", "cep": "91330-150", "lat": -30.0358, "lon": -51.17017, "st": "ok"}, {"nucleo": "N1", "cat": "Escola", "nome": "Colégio Província de São Pedro", "end": "Avenida Marechal Andréa 345, Boa Vista, Porto Alegre", "cep": "91340-400", "lat": -30.02569, "lon": -51.17331, "st": "ok"}, {"nucleo": "N1", "cat": "Escola", "nome": "Colégio Monteiro Lobato", "end": "Rua 14 de Julho 687, Boa Vista, Porto Alegre", "cep": "91340-430", "lat": -30.02509, "lon": -51.17371, "st": "ok"}, {"nucleo": "N2", "cat": "Escola", "nome": "Colégio Leonardo da Vinci Alfa", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N3", "cat": "Escola", "nome": "Colégio Leonardo da Vinci Beta", "end": "Avenida Icaraí 1879, Cristal, Porto Alegre", "cep": "90810-000", "lat": -30.09481, "lon": -51.24531, "st": "ok"}, {"nucleo": "N2", "cat": "Escola", "nome": "Colégio Israelita Brasileiro", "end": "Avenida Protásio Alves 943, Santa Cecília, Porto Alegre", "cep": "91910-000", "lat": -30.04013, "lon": -51.19927, "st": "ok"}, {"nucleo": "N2", "cat": "Escola", "nome": "Colégio Marista Rosário", "end": "Praça Dom Sebastião 2, Independência, Porto Alegre", "cep": "90035-080", "lat": -30.0305, "lon": -51.218, "st": "ok"}, {"nucleo": "N3", "cat": "Escola", "nome": "Colégio João XXIII", "end": "Rua Sepé Tiarajú 1013, Santa Tereza, Porto Alegre", "cep": "90840-360", "lat": -30.07713, "lon": -51.21599, "st": "ok"}, {"nucleo": "N2", "cat": "Escola", "nome": "Colégio Pastor Dohms", "end": "Rua Américo Vespúcio 483, Higienópolis, Porto Alegre", "cep": "90550-031", "lat": -30.0128, "lon": -51.18736, "st": "ok"}, {"nucleo": "N3", "cat": "Escola", "nome": "Colégio João Paulo I", "end": "Travessa Pedra Redonda 400, Jardim Isabel, Porto Alegre", "cep": "91760-630", "lat": -30.12497, "lon": -51.23903, "st": "ok"}, {"nucleo": "N4", "cat": "Escola", "nome": "Colégio Leonardo da Vinci Canoas", "end": "Rua Aurora, Marechal Rondon, Canoas", "cep": "92020-510", "lat": -29.91039, "lon": -51.17357, "st": "ok"}, {"nucleo": "N6", "cat": "Escola", "nome": "Colégio Sinodal", "end": "Avenida Wilhelm Rotermund, Morro do Espelho, São Leopoldo", "cep": "93030-220", "lat": -29.77569, "lon": -51.1378, "st": "ok"}, {"nucleo": "N6", "cat": "Escola", "nome": "IENH", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N6", "cat": "Escola", "nome": "Colégio Santa Catarina NH", "end": "Rua General Osório 729, Hamburgo Velho, Novo Hamburgo", "cep": "93510-205", "lat": -29.67669, "lon": -51.11583, "st": "ok"}, {"nucleo": "N6", "cat": "Escola", "nome": "Colégio Marista Pio XII", "end": "Avenida Nicolau Becker 182, Vila Rosa, Novo Hamburgo", "cep": "93315-042", "lat": -29.68294, "lon": -51.1342, "st": "ok"}, {"nucleo": "N1", "cat": "Shopping", "nome": "Shopping Iguatemi", "end": "Avenida João Wallig 1800, Jardim Europa, Porto Alegre", "cep": "91340-001", "lat": -30.02479, "lon": -51.16226, "st": "ok"}, {"nucleo": "N2", "cat": "Shopping", "nome": "Moinhos Shopping", "end": "Rua Olavo Barreto Viana 36, Moinhos de Vento, Porto Alegre", "cep": "90570-001", "lat": -30.02336, "lon": -51.20132, "st": "ok"}, {"nucleo": "N1", "cat": "Shopping", "nome": "Viva Open Mall", "end": "Avenida Nilo Peçanha 3228, Jardim Europa, Porto Alegre", "cep": "91330-001", "lat": -30.0282, "lon": -51.15795, "st": "ok"}, {"nucleo": "N1", "cat": "Shopping", "nome": "Bourbon Shopping Country", "end": "Avenida Túlio de Rose 80, Jardim Europa, Porto Alegre", "cep": "91340-110", "lat": -30.02187, "lon": -51.1625, "st": "ok"}, {"nucleo": "N3", "cat": "Shopping", "nome": "BarraShoppingSul", "end": "Avenida Diário de Notícias 300, Cristal, Porto Alegre", "cep": "90810-080", "lat": -30.08518, "lon": -51.24439, "st": "ok"}, {"nucleo": "N3", "cat": "Shopping", "nome": "Pontal Shopping", "end": "Rua Doutor Oswaldo de Lia Pires, Cristal, Porto Alegre", "cep": "90820-080", "lat": -30.08029, "lon": -51.24793, "st": "ok"}, {"nucleo": "N2", "cat": "Shopping", "nome": "Pátio 24", "end": "Rua 24 de Outubro, Moinhos de Vento, Porto Alegre", "cep": "90510-002", "lat": -30.02513, "lon": -51.20146, "st": "ok"}, {"nucleo": "N3", "cat": "Shopping", "nome": "Paseo Zona Sul", "end": "Avenida Wenceslau Escobar 1823, Tristeza, Porto Alegre", "cep": "91900-000", "lat": -30.10483, "lon": -51.25441, "st": "ok"}, {"nucleo": "N4", "cat": "Shopping", "nome": "ParkShopping Canoas", "end": "4545, Marechal Rondon, Canoas", "cep": "92020-475", "lat": -29.91612, "lon": -51.16476, "st": "ok"}, {"nucleo": "N3", "cat": "Condomínio", "nome": "Terra Ville Golf Club", "end": "8000, Belém Novo, Porto Alegre", "cep": "91780-070", "lat": -30.19318, "lon": -51.17011, "st": "ok"}, {"nucleo": "N3", "cat": "Condomínio", "nome": "Alphaville Porto Alegre", "end": "Estrada das 3 Meninas 1701, Vila Nova, Porto Alegre", "cep": "91787-400", "lat": -30.12594, "lon": -51.18922, "st": "ok"}, {"nucleo": "N3", "cat": "Condomínio", "nome": "Residencial Torremolinos", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N5", "cat": "Condomínio", "nome": "Alphaville Gravataí", "end": "Parque São Vicente, Gravataí", "cep": "", "lat": -29.91487, "lon": -51.01786, "st": "ok"}, {"nucleo": "N5", "cat": "Condomínio", "nome": "Prado BairroCidade", "end": "Rua Antônio Prado, Vera Cruz, Gravataí", "cep": "94110-080", "lat": null, "lon": null, "st": "casou com uma rua de outro bairro"}, {"nucleo": "N5", "cat": "Condomínio", "nome": "Los Álamos", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N5", "cat": "Condomínio", "nome": "City Park Residence", "end": "Cachoeirinha", "cep": "", "lat": -29.91517, "lon": -51.11159, "st": "ok"}, {"nucleo": "N5", "cat": "Condomínio", "nome": "Villagio Firenze", "end": "Jardim do Bosque, Cachoeirinha", "cep": "", "lat": -29.92139, "lon": -51.09986, "st": "ok"}, {"nucleo": "N4", "cat": "Condomínio", "nome": "Jardim do Lago Clube Residencial", "end": "Marechal Rondon, Canoas", "cep": "", "lat": null, "lon": null, "st": "ponto aproximado (área verde)"}, {"nucleo": "N7", "cat": "Condomínio", "nome": "Península Ponta da Figueira", "end": "4000, Sans Souci, Eldorado do Sul", "cep": "92990-000", "lat": -30.03579, "lon": -51.30707, "st": "ok"}, {"nucleo": "N6", "cat": "Condomínio", "nome": "Country Village NH", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N6", "cat": "Condomínio", "nome": "Horizon Clube Residencial", "end": "Encosta do Sol, Estância Velha", "cep": "", "lat": -29.67069, "lon": -51.18304, "st": "ok"}, {"nucleo": "N7", "cat": "Condomínio", "nome": "Cantegril", "end": "São Lucas, Viamão", "cep": "94450-690", "lat": -30.07489, "lon": -51.06869, "st": "ok"}, {"nucleo": "N7", "cat": "Condomínio", "nome": "Buena Vista Viamão", "end": "São Lucas, Viamão", "cep": "", "lat": -30.07096, "lon": -51.05325, "st": "ok"}, {"nucleo": "N1", "cat": "Idiomas", "nome": "Yázigi Boa Vista", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N2", "cat": "Idiomas", "nome": "Cultura Inglesa Quintino", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N2", "cat": "Idiomas", "nome": "Cultura Inglesa Menino Deus", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N2", "cat": "Idiomas", "nome": "ICBNA Bom Fim", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N1", "cat": "Clube", "nome": "Porto Alegre Country Club", "end": "Rua Líbero Badaró 524, Boa Vista, Porto Alegre", "cep": "90480-201", "lat": -30.02425, "lon": -51.16779, "st": "ok"}, {"nucleo": "N2", "cat": "Clube", "nome": "Leopoldina Juvenil", "end": "Rua Marquês do Herval, 280, Moinhos de Vento, Porto Alegre (a confirmar)", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N2", "cat": "Clube", "nome": "GNU Moinhos de Vento", "end": "Rua Quintino Bocaiúva 500, Moinhos de Vento, Porto Alegre", "cep": "90440-050", "lat": -30.02251, "lon": -51.1978, "st": "ok"}, {"nucleo": "N2", "cat": "Clube", "nome": "GNU Alto Petrópolis", "end": "Avenida João Obino 300, Petrópolis, Porto Alegre", "cep": "90470-150", "lat": -30.03393, "lon": -51.18295, "st": "ok"}, {"nucleo": "N2", "cat": "Clube", "nome": "GNU Petrópole", "end": "Rua Riveira, Petrópolis, Porto Alegre", "cep": "90670-020", "lat": -30.04734, "lon": -51.1918, "st": "ok"}, {"nucleo": "N2", "cat": "Clube", "nome": "SOGIPA", "end": "Rua Dom Pedro II, São João, Porto Alegre", "cep": "90550-142", "lat": null, "lon": null, "st": "ponto aproximado (parada próxima)"}, {"nucleo": "N2", "cat": "Premium", "nome": "Rua Padre Chagas", "end": "Rua Padre Chagas, Moinhos de Vento, Porto Alegre", "cep": "90570-080", "lat": -30.02466, "lon": -51.20293, "st": "ok"}, {"nucleo": "N2", "cat": "Premium", "nome": "Praça da Encol", "end": "Bela Vista, Porto Alegre", "cep": "90560-005", "lat": -30.03619, "lon": -51.18749, "st": "ok"}, {"nucleo": "N2", "cat": "Premium", "nome": "Parcão", "end": "Moinhos de Vento, Porto Alegre", "cep": "", "lat": -30.02661, "lon": -51.20038, "st": "ok"}, {"nucleo": "N1", "cat": "Premium", "nome": "Parque Germânia", "end": "Jardim Europa, Porto Alegre", "cep": "", "lat": -30.02559, "lon": -51.1578, "st": "ok"}, {"nucleo": "N2", "cat": "Premium", "nome": "Zaffari Moinhos", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N2", "cat": "Idiomas", "nome": "Cultura Inglesa", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}, {"nucleo": "N2", "cat": "Idiomas", "nome": "ICBNA", "end": "", "cep": "", "lat": null, "lon": null, "st": "a confirmar"}], "ev": {"nome": "CT Parque Cristal (seletiva 30/01)", "end": "Av. Diário de Notícias, 915, Cristal, Porto Alegre", "cep": "90810-080", "lat": -30.088345, "lon": -51.2485996}};
+const NC={N1:'#0b84c6',N2:'#111418',N3:'#2bb3a3',N4:'#7a5af8',N5:'#d9467a',N6:'#e0912f',N7:'#7b8794'};
+const NN={N1:'1 · Alto padrão residencial',N2:'2 · Elite tradicional',N3:'3 · Zona Sul',N4:'4 · Canoas',N5:'5 · Gravataí e Cachoeirinha',N6:'6 · Vale dos Sinos',N7:'7 · Eldorado e Viamão'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=D.places.filter(p=>p.st==='ok').length;
+document.getElementById('kpis').innerHTML=[[D.pins.length,'pinos no Meta'],[7,'núcleos, sem litoral'],[ok,'locais com endereço e CEP'],[D.places.length-ok,'locais a confirmar']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+document.getElementById('legend').innerHTML=Object.keys(NN).map(k=>`<span><i style="background:${k==='N2'?'var(--blk)':NC[k]}"></i>${esc(NN[k])}</span>`).join('')+'<span>★ CT Cristal</span>';
+const W8={N1:25,N2:25,N3:20,N4:10,N5:10,N6:7,N7:3};
+document.getElementById('split').innerHTML=Object.keys(W8).map(k=>`<div class="bar"><span>${esc(NN[k])}</span><div style="width:${W8[k]*4}%;background:${k==='N2'?'var(--blk)':NC[k]}"></div><span class="n" style="text-align:right">${W8[k]}%</span></div>`).join('');
+document.querySelector('#pins tbody').innerHTML=D.pins.map(p=>`<tr><td data-l="Pino"><b>${esc(p.nome)}</b></td><td data-l="Núcleo">${esc(p.nucleo)}</td><td data-l="Prioridade">${esc(p.prio)}</td><td class="n" data-l="Lat">${p.lat.toFixed(4)}</td><td class="n" data-l="Long">${p.lon.toFixed(4)}</td><td class="n" data-l="Raio">${p.raio} km</td><td class="n" data-l="Até o CT">${p.dist} km</td><td data-l="Cobre">${esc(p.ref)}</td></tr>`).join('');
+const order={Escola:1,Clube:2,Condomínio:3,Idiomas:4,Shopping:5,Premium:6};
+const pl=[...D.places].sort((a,b)=>(order[a.cat]||9)-(order[b.cat]||9)||a.nucleo.localeCompare(b.nucleo));
+document.querySelector('#places tbody').innerHTML=pl.map(p=>`<tr><td data-l="Local"><b>${esc(p.nome)}</b></td><td data-l="Tipo">${esc(p.cat)}</td><td data-l="Núcleo">${esc(p.nucleo)}</td><td data-l="Endereço">${p.st==='ok'||p.end?esc(p.end):''}${p.st!=='ok'?` <span class="warn">${esc(p.st)}</span>`:''}</td><td class="n" data-l="CEP">${esc(p.cep||'—')}</td><td class="n" data-l="Lat, long">${p.lat?p.lat+', '+p.lon:'—'}</td></tr>`).join('');
+document.getElementById('todo').innerHTML=D.places.filter(p=>p.st!=='ok').map(p=>`<li><b>${esc(p.nome)}</b>: ${esc(p.st)}</li>`).join('')+'<li><b>Prédios de luxo</b> (Pininfarina, The Arch, Terrazzas, Le Tresor, The Highlands e os demais): já ficam dentro dos pinos P01, P03 e P07; só viram pino próprio se faltar alcance.</li>';
+const box=document.getElementById('map');
+const draw=()=>{const W=box.clientWidth,H=box.clientHeight,m=28;
+  const pts=[...D.pins,{lat:D.ev.lat,lon:D.ev.lon,raio:0}];
+  const k=Math.cos(-30*Math.PI/180);
+  let x0=Math.min(...pts.map(p=>p.lon))-0.05,x1=Math.max(...pts.map(p=>p.lon))+0.05,y0=Math.min(...pts.map(p=>p.lat))-0.04,y1=Math.max(...pts.map(p=>p.lat))+0.04;
+  const sx=(W-2*m)/((x1-x0)*k),sy=(H-2*m)/(y1-y0),s=Math.min(sx,sy);
+  const ox=(W-(x1-x0)*k*s)/2,oy=(H-(y1-y0)*s)/2;
+  const X=lon=>ox+(lon-x0)*k*s,Y=lat=>oy+(y1-lat)*s,KM=s/111;
+  const ex=X(D.ev.lon),ey=Y(D.ev.lat);
+  let g=[10,25,50].map(r=>`<circle cx="${ex}" cy="${ey}" r="${r*KM}" fill="none" stroke="var(--mut)" stroke-dasharray="3 4" opacity=".6"/><text x="${ex-r*KM*0.71-4}" y="${ey+r*KM*0.71+12}" text-anchor="end" fill="var(--mut)">${r} km</text>`).join('');
+  g+=D.pins.map(p=>{const c=p.nucleo==='N2'?'var(--blk)':NC[p.nucleo];return `<circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="${Math.max(3,p.raio*KM)}" fill="${c}" fill-opacity=".28" stroke="${c}"/><circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="2.2" fill="${c}"/>`}).join('');
+  const lab=[['Vale dos Sinos',-29.677,-51.11],['Canoas',-29.915,-51.167],['Gravataí',-29.915,-51.018],['Viamão',-30.073,-51.061],['Eldorado do Sul',-30.036,-51.307],['Belém Novo',-30.193,-51.17],['Moinhos · Bela Vista',-30.03,-51.19]];
+  g+=lab.map(l=>l[0]==='Eldorado do Sul'?`<text x="${X(l[2])-8}" y="${Y(l[1])+18}" text-anchor="end">${l[0]}</text>`:`<text x="${X(l[2])+8}" y="${Y(l[1])-8}">${l[0]}</text>`).join('');
+  g+=`<text x="${ex}" y="${ey+6}" text-anchor="middle" style="font-size:20px;fill:var(--blue)">★</text><text x="${ex+12}" y="${ey+22}" style="font-weight:600">CT Cristal</text>`;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`;};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>

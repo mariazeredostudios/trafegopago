@@ -95,3 +95,14 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
   - QUALIFICADO: **GRÊMIO JAN - FLEXÍVEL (COPY QUALIFICADO)** 120252863412410675: valor/experiência ("Algumas experiências ficam para sempre").
   - ABERTO: **GRÊMIO JAN - FLEXÍVEL (COPY ABERTO)** 120252863461440675: coração do atleta ("Já imaginou entrar em campo…").
 - Total: R$70/dia. Aguardando "ativa".
+
+## 10/12: mapeamento geográfico (lista da usuária) → 27 pinos
+- Página: https://claude.ai/artifact/ELhFowPkvDKwuvZbHkAzMK (arquivo relatorios/2026-12-10-gremio-mapa-qualificado.html;
+  dados em relatorios/insumos/2026-12-10-gremio-locais.json). Geocodificação: OpenStreetMap, 10/12.
+- Local da seletiva (Sympla): Av. Diário de Notícias 915, Cristal, CEP 90810-080 (-30.0883, -51.2486).
+- 7 núcleos: N1 alto padrão residencial; N2 elite tradicional; N3 Zona Sul; N4 Canoas; N5 Gravataí/Cachoeirinha;
+  N6 Vale dos Sinos; N7 Eldorado/Viamão. Sem litoral.
+- Proposta (aguardando "aplica"): dividir o QUALIFICADO em POA (P01–P17, R$28) e METRO (P18–P27, R$12); ABERTO RS R$30.
+  Trocar os 13 pinos aproximados atuais pelos 17 pinos POA corrigidos.
+- 17 locais a confirmar (Pan American, Leonardo da Vinci Alfa, IENH, Torremolinos, Prado, Los Álamos, Country Village,
+  cursos de idiomas, Leopoldina, Jardim Mauá, Sans Souci etc.).
