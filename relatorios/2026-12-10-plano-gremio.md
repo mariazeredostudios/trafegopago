@@ -1,4 +1,4 @@
-# Plano Grêmio: próxima seletiva (data a confirmar)
+# Plano Grêmio: seletiva 30/01/2027 (sábado, 08h, CT Parque Cristal, Porto Alegre)
 
 Decisão da usuária (10/12): **só 2 conjuntos: COMPRADORES SYMPLA e ESTADO PAIS & FUTEBOL.**
 Copy sem nenhuma palavra começando com "inter". Grêmio não tem orgânico (100% pago).
@@ -20,7 +20,11 @@ Copy sem nenhuma palavra começando com "inter". Grêmio não tem orgânico (100
 - **ESTADO PAIS & FUTEBOL - FLEX** (de 120252634558920675): RS, 25–65, Advantage+. Interesses Futebol
   6003107902433, Pais 6003332764437; comportamentos Soccer fans 6080562614783 / 6080562616983;
   status familiar Pais 6002714398372, filhos 13–17 6023005681983, filhos 9–12 6023080302983.
-- Excluir compradores da seletiva de 05/12 (ver exclusão disponível).
+- Sem exclusão de compradores: o próprio COMPRADORES SYMPLA mira quem já comprou Grêmio (180D), como no POA 05/12, que vendeu 5.
 
 ## Pendente
 Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade saem dele) e artes.
+
+## Sympla
+- 3673774: https://www.sympla.com.br/evento/seletiva-grEmio-experience/3673774 (publicado; 30/01/2027 08h–10h).
+- Início sugerido: 31/12 (30 dias), ~R$80/dia (COMPRADORES R$45 + ESTADO R$35); última semana ~R$100/dia.
