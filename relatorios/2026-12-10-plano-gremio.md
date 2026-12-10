@@ -106,3 +106,10 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
   Trocar os 13 pinos aproximados atuais pelos 17 pinos POA corrigidos.
 - 17 locais a confirmar (Pan American, Leonardo da Vinci Alfa, IENH, Torremolinos, Prado, Los Álamos, Country Village,
   cursos de idiomas, Leopoldina, Jardim Mauá, Sans Souci etc.).
+
+## 10/12: ATIVADO ("aplica em um anuncio só e ativa")
+- Usuária preferiu **um conjunto qualificado só** (sem dividir POA/Metro): os 27 pinos (P01–P27) entraram no
+  QUALIFICADO 120252863281430675, substituindo os pinos aproximados e as chaves de bairro.
+- Ligados: campanha GRÊMIO JAN 30/01, QUALIFICADO (R$40), ABERTO RS (R$30), anúncios COPY QUALIFICADO e COPY ABERTO.
+- Total R$70/dia. Leitura: 21/12 (cortar o pior; depois ~R$44/dia). Como os núcleos estão num conjunto só,
+  a região de quem compra vem do campo "cidade/bairro" no Sympla.
