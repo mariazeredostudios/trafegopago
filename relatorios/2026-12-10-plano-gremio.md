@@ -78,3 +78,20 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
   Busca de bairros interrompida pela usuária. Chaves já achadas (RS): Moinhos de Vento 2775511; Mont'serrat 2785951;
   Bela Vista e Petrópolis têm várias chaves no RS (conferir qual é a de POA).
 - Total previsto: R$70/dia até 21/12 (~R$770); depois ~R$44/dia, cortando o pior em 21/12.
+
+## 10/12: qualificado montado + copies novas + vídeos (tudo PAUSADO)
+- **QUALIFICADO: LOCAIS + 1% VIAJANTES + ALTO VALOR + PAIS - FLEX** (120252863281430675): **R$40/dia**.
+  - Onde: bairros Moinhos de Vento (2775511) e Mont'Serrat (2785951) + 13 pinos (1–2 km, coordenadas aproximadas):
+    Bela Vista; Petrópolis; Três Figueiras (Farroupilha); Chácara das Pedras; Boa Vista/Jardim Europa/Iguatemi/Bourbon Country;
+    Auxiliadora/Higienópolis; Rio Branco; Independência (Rosário/Bom Conselho/União/Leopoldina); Menino Deus; Praia de Belas;
+    Zona Sul (Tristeza/Vila Assunção/Pedra Redonda, 2 km); BarraShoppingSul; Sogipa. Sem praias.
+  - Quem (sugestões, Advantage+): COMPRADORES VIAGENS GERAL 120250316246660675 + Semelhante 1% 120250316250800675;
+    bens de alto valor 6046096201583 / médio-alto 6110813675983; pais (todos, 9–12, 13–17). Idade 25–65, sugestão 30–60
+    (o Meta não aceita idade máxima < 65 com Advantage+).
+  - Fora por falta de endereço: condomínios (Alphaville, Terraville) e cursos de inglês → pedir endereços.
+- **ABERTO** (120252863280700675): R$30/dia.
+- Vídeos: VÍDEO 1 (treino) 1530615495909830, capa fc358c7a…; VÍDEO 2 (depoimento, "30 de janeiro | CT Cristal") 1153220844137536, capa d406b9ac….
+- Anúncios (8 artes + 2 vídeos cada; saíram as 9:16 de corrida e de dois jogadores, porque os vídeos ocupam os stories):
+  - QUALIFICADO: **GRÊMIO JAN - FLEXÍVEL (COPY QUALIFICADO)** 120252863412410675: valor/experiência ("Algumas experiências ficam para sempre").
+  - ABERTO: **GRÊMIO JAN - FLEXÍVEL (COPY ABERTO)** 120252863461440675: coração do atleta ("Já imaginou entrar em campo…").
+- Total: R$70/dia. Aguardando "ativa".
