@@ -37,3 +37,28 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
 - Todos: pixel 8699470433453828 (Compra), 7d clique / 1d visualização, criativo dinâmico, término 30/01/2027 às 07h.
 - R$47/dia × 51 ≈ R$2.400; sobra ~R$100 para reforçar a última semana (23–29/01), mais o que for cortado na leitura.
 - Falta: artes → anúncios (copy sem "inter…") → ok → ativar.
+
+## 10/12: artes e anúncios (PAUSADOS)
+- 12 artes recebidas. A de **Tramandaí (31/01)** ficou de fora da campanha de POA.
+- 11 artes na conta: 1:1 124 056fea5d… · 125 fdde69f5… · 126 68ec421b… ; 9:16 127 fd46ca60… · 128 c29206c6… · 129 75eaed4a… ;
+  4:5 130 bb57210e… · 131 9c66f1be… · 132 7f01512d… · 133 (programa) 954ac48e… · 134 ("quer jogar") c2501062…
+- FLEX aceita 10 mídias: fica de fora a 126 (torcida 1:1; a torcida segue em 4:5 e 9:16).
+- **ESTADO PAIS & FUTEBOL**: GRÊMIO JAN - FLEXÍVEL (COPY A) 120252863412410675 (torcedor/pais, Disney Cup 2027).
+- **COMPRADORES SYMPLA**: GRÊMIO JAN - FLEXÍVEL (COPY B) 120252863461440675 ("mais uma chance de vestir o Tricolor fora do Brasil").
+- Copies conferidas: nenhuma palavra começando com "inter".
+- 2 vídeos (.mov, 9:16, 35 s e 53 s; o 2º diz "30 de janeiro | CT Cristal"): a Windsor só sobe vídeo por link público → pedir link do Dropbox/Drive.
+
+## Estratégia POA (30/01) × Tramandaí (31/01): não competir
+- **Até ~10/01:** só POA, estado inteiro.
+- **Quando Tramandaí entrar (~10/01, pico do verão, 3 semanas):**
+  - POA passa a **excluir o Litoral Norte** (Tramandaí + ~60 km: Imbé, Cidreira, Osório, Xangri-lá, Capão da Canoa, Balneário Pinhal).
+  - Tramandaí mira **só o Litoral Norte** ("mora ou esteve recentemente": pega os veranistas de POA que estão na praia).
+  - Quem está no litoral vê só Tramandaí; quem está em POA/interior do estado vê só POA. Sem leilão contra si mesmo.
+  - Copy de Tramandaí: "Está no litoral? A seletiva vem até você — Tramandaí, 31/01".
+  - Tentar públicos de compradores de cada evento (URL do Sympla) e excluir um do outro.
+- **Públicos de Tramandaí = lógica de Sinop (praça externa):**
+  | Público em Sinop | Gasto | Vendas | Custo/venda | Checkouts |
+  |---|---|---|---|---|
+  | CIDADE + 25+ PAIS & FUTEBOL | R$1.047 | 14 | **R$75** | 69 |
+  | CIDADE + HOMENS 18–44 | R$1.572 | 19 | **R$83** | 97 |
+  | COMPRADORES SYMPLA | R$149 | 0 | — | 5 |
