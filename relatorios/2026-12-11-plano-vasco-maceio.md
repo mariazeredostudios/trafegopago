@@ -43,3 +43,14 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
   - qualificado → MELHORES BAIRROS + LOCAIS Maceió (Ponta Verde, Pajuçara, Jatiúca, Farol, Cruz das Almas);
   - aberto → MACEIÓ HOMENS 18–44 ou MACEIÓ 25+ PAIS & FUTEBOL (os melhores de Sinop).
 - Regra de troca: conjunto com ~R$150 sem venda (cruzando com o Sympla) → troca pela reserva do mesmo tipo.
+
+## 11/12: criação (PAUSADO, aguardando Sympla e artes)
+- Verba **R$2.500**, começar já: QUALIFICADO R$30 + ABERTO R$20 = R$50/dia (51 dias ≈ R$2.550: rebalancear
+  nas leituras para sobrar verba na última semana).
+- Campanha **VASCO MACEIÓ 31/01** (120252878548630675): Vendas, ABO, limite R$2.500.
+- **QUALIFICADO: PAIS + ALTO VALOR (VASCO NOV) MACEIÓ+40 - FLEX** (120252878549430675): R$30/dia, Maceió (258670) + 40 km.
+- **ABERTO: MACEIÓ+40 ABERTO - FLEX** (120252878549670675): R$20/dia, Maceió + 40 km, sem interesses.
+- Ambos: pixel 8699470433453828 (Compra), 7d clique / 1d visualização, criativo dinâmico, Advantage+,
+  término **31/01/2027 às 07h** (ajustar quando o Sympla trouxer o horário).
+- Maceió + 40 km já cobre as praças nobres vizinhas: Barra de São Miguel, Praia do Francês (Marechal Deodoro),
+  Ipioca/Garça Torta, Paripueira. Opção a decidir: somar **Arapiraca (242506) + 15 km** só no qualificado.
