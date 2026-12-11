@@ -33,4 +33,4 @@
 | 16–22/01 | Fla JAN: última semana (reforço) |
 | 23/01 | Seletiva Fla JAN. 23–29/01: Grêmio última semana (+ RMKT se sobrar verba) |
 | 24/01 | Seletiva Bota JAN |
-| 30/01 | Seletiva Grêmio POA · 31/01 Tramandaí |
+| 30/01 | Seletiva Grêmio POA · 31/01 Tramandaí e **Vasco Maceió** (seletiva extra; Sympla em produção) |
