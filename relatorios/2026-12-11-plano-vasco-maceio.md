@@ -17,3 +17,29 @@ Praça externa (como Sinop e Tramandaí). O Vasco não faz collab: a campanha de
 - **ABERTO MACEIÓ +40 HOMENS 18–44** (~25%): reserva/teste, como em Sinop.
 - Copies: qualificado = valor/experiência; aberto = coração do atleta.
 - Mesmo dia de Tramandaí (31/01), mas outra praça: sem conflito.
+
+## 11/12: decisão da usuária: só 2 públicos (1 aberto + 1 qualificado que já funciona no Vasco)
+Se um ficar caro, troca só aquele por outro do mesmo tipo.
+
+### Histórico Vasco (vendas no Meta)
+| Público | SET | OUT | NOV | Total |
+|---|---|---|---|---|
+| **PAIS + ALTO VALOR** (RJ) | R$996 / 18 (R$55) | R$1.119 / 11 (R$102) | R$1.335 / 14 (R$95) | R$3.450 / 43 (**R$80**) |
+| PAIS + ALTO VALOR (BSB, ES, JF: fora do RJ) | — | R$545 / 4 (R$136) | — | |
+| MELHORES BAIRROS (+ LOCAIS) | — | R$571 / 8 (R$71) | R$255 / 1 | |
+| 1% DOS VIAJANTES | R$318 / 2 | — | R$442 / 1 | fraco no Vasco |
+| PAIS + VIAJANTES FREQUENTES | R$682 / 6 (R$114) | R$108 / 0 | — | |
+| CIDADE ADVANTAGE (aberto, 1º ciclo) | R$410 / 4 (R$103) | | | |
+| ESTADO ADVANTAGE (aberto) | R$426 / 1 | | | ❌ |
+| FUTEBOL + PAIS / FUTEBOL + CIDADE | R$109 / 0 · R$211 / 0 | | | ❌ no Vasco |
+
+### Estrutura
+- **QUALIFICADO: PAIS + ALTO VALOR (VASCO NOV) - FLEX** (copiado de 120252117849780675): Maceió + 40 km;
+  interesses férias, gosto caro, primeira classe, pais, resorts de luxo, veículos de luxo, viagem, bens de luxo;
+  comportamentos viajantes frequentes, alto valor, compradores engajados, médio-alto valor; pais (todos, 6–8, 9–12, 13–17);
+  sugestão 30–55; Advantage+.
+- **ABERTO: MACEIÓ +40 ABERTO - FLEX**: sem interesses, 18–65, Advantage+ (lógica CIDADE ADVANTAGE / RJ ABERTO / Recife+40).
+- Reservas se ficar caro:
+  - qualificado → MELHORES BAIRROS + LOCAIS Maceió (Ponta Verde, Pajuçara, Jatiúca, Farol, Cruz das Almas);
+  - aberto → MACEIÓ HOMENS 18–44 ou MACEIÓ 25+ PAIS & FUTEBOL (os melhores de Sinop).
+- Regra de troca: conjunto com ~R$150 sem venda (cruzando com o Sympla) → troca pela reserva do mesmo tipo.
