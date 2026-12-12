@@ -113,3 +113,6 @@ Verba: **R$2.500** (confirmada em 10/12). Faltam: link do Sympla (data e cidade 
 - Ligados: campanha GRÊMIO JAN 30/01, QUALIFICADO (R$40), ABERTO RS (R$30), anúncios COPY QUALIFICADO e COPY ABERTO.
 - Total R$70/dia. Leitura: 21/12 (cortar o pior; depois ~R$44/dia). Como os núcleos estão num conjunto só,
   a região de quem compra vem do campo "cidade/bairro" no Sympla.
+
+## 12/12: parcial (~2 dias)
+- ABERTO R$57 / 1 venda (5 checkouts); QUALIFICADO R$73 / 0 (2 checkouts). Cedo demais; leitura em 21/12.

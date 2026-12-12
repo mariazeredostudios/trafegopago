@@ -53,3 +53,7 @@ Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 �
 - RJ ABERTO, PAIS + ALTO VALOR e RMKT FLA: R$15 → **R$30/dia** cada (R$90/dia).
 - Projeção: R$90/dia × 44 dias ≈ R$3.960 > limite de R$2.500 (acabaria ~05/01). Rebalancear na leitura de 15/12
   (cortar o que não vender), guardando verba para a última semana (16–22/01).
+
+## 12/12: parcial (08–12/12)
+- RMKT FLA R$96 / **4 vendas (R$24)**; RJ ABERTO R$94 / 1; PAIS + ALTO VALOR R$95 / 0. Total R$286 / 5 (**R$57**).
+- Vendas entrando: o problema do "evento encerrou" não está travando. Leitura completa em 15/12.
