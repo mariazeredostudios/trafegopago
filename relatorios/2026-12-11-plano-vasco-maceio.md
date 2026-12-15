@@ -73,3 +73,5 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
   - QUALIFICADO: **VASCO MACEIÓ - FLEXÍVEL (COPY QUALIFICADO)** 120252935056620675 ("Algumas experiências ficam para sempre").
   - ABERTO: **VASCO MACEIÓ - FLEXÍVEL (COPY ABERTO)** 120252935625290675 ("Já imaginou vestir a camisa do Vasco…").
 - Pendente: carrossel (onde entra), vídeos (link), 9:16 high-five corrigida, pixel no Sympla 3681584.
+- 15/12: vídeos na conta: VÍDEO 1 1173776822060790 (capa 9f932de5…), VÍDEO 2 1905930500405289 (capa a5879806…).
+  Os 2 anúncios agora têm 8 artes (saíram as 9:16 143 e 144) + 2 vídeos. Aguardando "ativa".
