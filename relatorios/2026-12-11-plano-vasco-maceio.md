@@ -54,3 +54,13 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
   término **31/01/2027 às 07h** (ajustar quando o Sympla trouxer o horário).
 - Maceió + 40 km já cobre as praças nobres vizinhas: Barra de São Miguel, Praia do Francês (Marechal Deodoro),
   Ipioca/Garça Torta, Paripueira. Opção a decidir: somar **Arapiraca (242506) + 15 km** só no qualificado.
+
+## 15/12: artes e vídeos recebidos
+- 15 artes: 5 por formato (1:1, 4:5, 9:16), mesmas 5 peças: high-five, programa oferece, dois jogadores, roda com treinador, dois meninos.
+- ⚠️ **9:16 high-five (141) está com "31 DE DEZEMBRO"** → não subiu; pedir a correção.
+- 14 artes na conta: 1:1 136 a08e1777… · 137 (programa) 04af00fe… · 138 e3d4b3f8… · 139 e50c37b8… · 140 71138c75…;
+  9:16 142 (programa) 77d89fce… · 143 fdcbaa9c… · 144 6345c264… · 145 33bd2bf6…;
+  4:5 146 e1e3857d… · 147 (programa) 72b1ae05… · 148 5456b494… · 149 dd301dce… · 150 c901f5bb….
+- "Tem carrossel aí": as 5 peças 1:1 formam uma sequência. Conjuntos FLEX (criativo dinâmico) só aceitam 1 anúncio → decidir onde entra o carrossel.
+- 2 vídeos .mov 9:16 (42 s e 33 s), apresentador iesports + atletas com colete do Vasco. Para subir: link Dropbox/Drive.
+- Ainda falta: link do Sympla (sem ele não há anúncio).
