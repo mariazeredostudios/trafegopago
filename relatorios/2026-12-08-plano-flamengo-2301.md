@@ -57,3 +57,14 @@ Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 �
 ## 12/12: parcial (08–12/12)
 - RMKT FLA R$96 / **4 vendas (R$24)**; RJ ABERTO R$94 / 1; PAIS + ALTO VALOR R$95 / 0. Total R$286 / 5 (**R$57**).
 - Vendas entrando: o problema do "evento encerrou" não está travando. Leitura completa em 15/12.
+
+## 15/12: leitura do teste (08–15/12)
+| Conjunto | Gasto | Visitas → checkout | Vendas | Custo/venda | Frequência |
+|---|---|---|---|---|---|
+| RMKT FLA | R$174 | 89 → 6 | 4 | R$43 | 2,13 |
+| PAIS + ALTO VALOR | R$175 | 88 → 7 | 3 | R$58 | 1,96 |
+| RJ ABERTO | R$175 | 99 → 8 | 2 | R$87 | 1,87 |
+| Total | R$523 | | 9 | **R$58** | |
+- Os 3 venderam: nada a cortar. Saldo R$1.977 para 38 dias; a R$90/dia acabaria ~06/01.
+- Proposta de ritmo (aguardando ok): 16–23/12 R$60/dia (PAIS 25, RMKT 20, RJ 15); 24/12–03/01 R$30/dia (Natal);
+  04–15/01 R$40/dia; 16–22/01 R$100/dia (última semana). Fecha ≈ R$2.500.
