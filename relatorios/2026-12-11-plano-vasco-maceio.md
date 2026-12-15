@@ -83,3 +83,8 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
   - **VASCO MACEIÓ - VÍDEO 1 (COPY ABERTO)** 120252935823550675.
 - O ABERTO FLEX antigo (120252878549670675 + anúncio 120252935625290675) fica **pausado e fora** (nunca rodou).
 - Para ligar: campanha + QUALIFICADO (FLEX, R$30) + ABERTO (CARROSSEL + VÍDEO, R$20) + seus 3 anúncios.
+
+## 15/12: ATIVADO ("Ativa Vasco")
+- Ligados: campanha VASCO MACEIÓ 31/01; QUALIFICADO FLEX (R$30) + anúncio COPY QUALIFICADO; ABERTO (CARROSSEL + VÍDEO) (R$20)
+  + CARROSSEL e VÍDEO 1. Total R$50/dia. ABERTO FLEX antigo segue pausado.
+- Leituras: junto com Grêmio (21/12 e 04/01); última semana 24–30/01.
