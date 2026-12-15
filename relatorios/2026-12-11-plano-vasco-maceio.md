@@ -88,3 +88,5 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
 - Ligados: campanha VASCO MACEIÓ 31/01; QUALIFICADO FLEX (R$30) + anúncio COPY QUALIFICADO; ABERTO (CARROSSEL + VÍDEO) (R$20)
   + CARROSSEL e VÍDEO 1. Total R$50/dia. ABERTO FLEX antigo segue pausado.
 - Leituras: junto com Grêmio (21/12 e 04/01); última semana 24–30/01.
+- 15/12 ("preciso que coloque em todas as copies"): **Aldebaran** incluído nos 4 anúncios (3 ativos + o FLEX antigo pausado):
+  "na Vasco Academy, no Aldebaran, em Maceió" / "📍 Vasco Academy, Aldebaran – Maceió"; títulos do aberto → "Seletiva Vasco no Aldebaran · 31/01".
