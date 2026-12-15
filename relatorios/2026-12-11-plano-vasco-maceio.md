@@ -64,3 +64,12 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
 - "Tem carrossel aí": as 5 peças 1:1 formam uma sequência. Conjuntos FLEX (criativo dinâmico) só aceitam 1 anúncio → decidir onde entra o carrossel.
 - 2 vídeos .mov 9:16 (42 s e 33 s), apresentador iesports + atletas com colete do Vasco. Para subir: link Dropbox/Drive.
 - Ainda falta: link do Sympla (sem ele não há anúncio).
+
+## 15/12: Sympla + Arapiraca + anúncios (PAUSADO, aguardando "ativa")
+- Sympla 3681584: https://www.sympla.com.br/evento/seletiva-vasco-international/3681584 · domingo 31/01/2027, 08h–12h,
+  Rua José Alfredo Marques 65, Maceió, CEP 57048-230 (-9.5935, -35.7397). Publicado. Término das campanhas 31/01 07h: ok.
+- **Arapiraca (242506) + 17 km** somada só ao QUALIFICADO (pedido da usuária). Raio mínimo de cidade no Meta ≈ 17 km.
+- Anúncios (10 artes cada: 1:1 136, 138; 4:5 146–150; 9:16 143–145; sem vídeos por enquanto):
+  - QUALIFICADO: **VASCO MACEIÓ - FLEXÍVEL (COPY QUALIFICADO)** 120252935056620675 ("Algumas experiências ficam para sempre").
+  - ABERTO: **VASCO MACEIÓ - FLEXÍVEL (COPY ABERTO)** 120252935625290675 ("Já imaginou vestir a camisa do Vasco…").
+- Pendente: carrossel (onde entra), vídeos (link), 9:16 high-five corrigida, pixel no Sympla 3681584.
