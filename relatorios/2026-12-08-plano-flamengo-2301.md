@@ -68,3 +68,5 @@ Campanha **FLAMENGO JAN 23/01** (120252826489570675), ABO, término 23/01/2027 �
 - Os 3 venderam: nada a cortar. Saldo R$1.977 para 38 dias; a R$90/dia acabaria ~06/01.
 - Proposta de ritmo (aguardando ok): 16–23/12 R$60/dia (PAIS 25, RMKT 20, RJ 15); 24/12–03/01 R$30/dia (Natal);
   04–15/01 R$40/dia; 16–22/01 R$100/dia (última semana). Fecha ≈ R$2.500.
+- 15/12 (aplicado, "desliga rj aberto e seguimos"): **RJ ABERTO pausado**. PAIS + ALTO VALOR e RMKT FLA mantidos a R$30
+  (total R$60/dia, o mesmo do ritmo proposto para 16–23/12). Próximo ajuste: 24/12 (Natal, ~R$30/dia).
