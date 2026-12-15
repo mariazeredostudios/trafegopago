@@ -75,3 +75,11 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
 - Pendente: carrossel (onde entra), vídeos (link), 9:16 high-five corrigida, pixel no Sympla 3681584.
 - 15/12: vídeos na conta: VÍDEO 1 1173776822060790 (capa 9f932de5…), VÍDEO 2 1905930500405289 (capa a5879806…).
   Os 2 anúncios agora têm 8 artes (saíram as 9:16 143 e 144) + 2 vídeos. Aguardando "ativa".
+
+## 15/12: carrossel (ordem da usuária: 1º high-five, 2º "O que o programa oferece", ambas 4:5)
+- Conjunto FLEX não aceita carrossel → criado **ABERTO: MACEIÓ+40 ABERTO (CARROSSEL + VÍDEO)** 120252935816700675
+  (comum, mesmo público e R$20/dia), PAUSADO, com:
+  - **VASCO MACEIÓ - CARROSSEL (COPY ABERTO)** 120252935822380675: 2 cards 4:5 na ordem pedida, sem reordenação automática;
+  - **VASCO MACEIÓ - VÍDEO 1 (COPY ABERTO)** 120252935823550675.
+- O ABERTO FLEX antigo (120252878549670675 + anúncio 120252935625290675) fica **pausado e fora** (nunca rodou).
+- Para ligar: campanha + QUALIFICADO (FLEX, R$30) + ABERTO (CARROSSEL + VÍDEO, R$20) + seus 3 anúncios.
