@@ -90,3 +90,11 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
 - Leituras: junto com Grêmio (21/12 e 04/01); última semana 24–30/01.
 - 15/12 ("preciso que coloque em todas as copies"): **Aldebaran** incluído nos 4 anúncios (3 ativos + o FLEX antigo pausado):
   "na Vasco Academy, no Aldebaran, em Maceió" / "📍 Vasco Academy, Aldebaran – Maceió"; títulos do aberto → "Seletiva Vasco no Aldebaran · 31/01".
+
+## 17/12: ABERTO sem vídeo, com carrossel + todas as artes ("tira esse vídeo" / "coloca o carrossel e todos os criativos")
+- 15–17/12: QUALIFICADO R$86 / 0 (2 checkouts); ABERTO carrossel R$28, vídeo R$2 (o Meta não entregava o vídeo).
+- **VÍDEO 1 (COPY ABERTO) pausado** (120252935823550675).
+- 5 anúncios de imagem única (4:5, copy do aberto com Aldebaran) **ligados** no ABERTO (CARROSSEL + VÍDEO):
+  HIGH-FIVE 120252973216380675 · PROGRAMA 120252973223610675 · DOIS JOGADORES 120252973229080675 ·
+  RODA COM TREINADOR 120252973231220675 · DOIS MENINOS 120252973235920675.
+- ABERTO agora: CARROSSEL + 5 artes (6 anúncios), R$20/dia. Leitura em 21/12.
