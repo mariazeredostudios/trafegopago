@@ -47,3 +47,9 @@ Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
 - Ligados: campanha FORTALEZA JAN 24/01, os 3 conjuntos (R$20 + R$20 + R$15 = R$55/dia) e os 12 anúncios.
 - Ritmo: R$55/dia até 15/01; subir para ~R$110/dia de 16 a 23/01 (propor no lembrete de 16/01).
 - Leituras junto com os outros: 21/12 e 04/01.
+
+## 17/12: Parceria com o Instagram do Fortaleza
+- A usuária confirmou que a parceria funciona e já colocou no VÍDEO APRESENTADORA (pelo Ads Manager).
+- Os outros 9 anúncios (ARTES, VÍDEO TREINADOR, VÍDEO RECAP) ainda estão sem parceria.
+- Pela Windsor não dá para ler nem gravar a parceria. Os anúncios ainda não têm entrega, então o relatório volta vazio. A parceria é feita no Ads Manager.
+- Como a parceria funciona, a função de Anunciante na página do Fortaleza deixa de ser urgente.
