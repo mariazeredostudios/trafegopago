@@ -22,3 +22,14 @@ Pedido da usuária em 17/12: "vamos subir do mesmo formato Fortaleza?" (repetir 
 
 ## Pendente (usuária)
 Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
+
+## 17/12: criação (PAUSADO)
+- Sympla 3650981: domingo **24/01/2027**, 08h–15h30, CT Ribamar Bezerra, Rua Quinze 313, Maracanaú (CEP 61922-140). Destino: Catalunya Winter Cup 2027 (Barcelona).
+- Campanha **FORTALEZA JAN 24/01** (120252973307470675), limite **R$2.500**, término 24/01 07h.
+- Conjuntos (comuns, não flexíveis; Fortaleza + 40 km cobre Maracanaú):
+  CIDADE_18A44 120252973310630675 (R$20) · MELHOR PUBLICO - 1% DOS VIAJANTES 120252973312270675 (R$20) · PAIS + ALTO VALOR 120252973321140675 (R$15).
+- Ritmo proposto: R$55/dia até 15/01 (~R$1.600) e ~R$110/dia de 16 a 23/01 (~R$880) → fecha ≈ R$2.480 sem acabar antes.
+- 10 artes na conta (1:1 f1–f3, 9:16 f4–f6, 4:5 f7–f10; o 9:16 "Espanha" veio duplicado).
+- **ARTES** (carrossel 4:5: Espanha → Catalunya → Rumo ao sonho → Programa) criado nos 3 conjuntos: 120252973419070675 · 120252973420540675 · 120252973422080675.
+- ⚠️ Página do Fortaleza (164225050303615) **recusou**: a conta perdeu a função de Anunciante. Anúncios saem pela página iesports até o Fortaleza devolver o acesso.
+- 3 vídeos recebidos (56 s, 28 s e 24 s, 9:16: apresentadora no CT, treinador Rafael Fialho, recap da 1ª seletiva). Para subir: links Dropbox/Drive.
