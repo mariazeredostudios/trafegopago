@@ -40,3 +40,5 @@ Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
   1% DOS VIAJANTES: TREINADOR 120252973477680675 · RECAP 120252973477780675;
   PAIS + ALTO VALOR: TREINADOR 120252973478570675 · RECAP 120252973479050675.
 - Para ligar: campanha + 3 conjuntos + 9 anúncios (3 ARTES + 6 vídeos). Aguardando "ativa".
+- 17/12: APRESENTADORA subiu na 3ª tentativa: 2307946749768067. Anúncio VÍDEO APRESENTADORA (PAUSADO) nos 3 conjuntos:
+  CIDADE 120252973508590675 · 1% 120252973511660675 · PAIS 120252973515540675. Total: 12 anúncios (3 ARTES + 9 vídeos).
