@@ -53,3 +53,5 @@ Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
 - Os outros 9 anúncios (ARTES, VÍDEO TREINADOR, VÍDEO RECAP) ainda estão sem parceria.
 - Pela Windsor não dá para ler nem gravar a parceria. Os anúncios ainda não têm entrega, então o relatório volta vazio. A parceria é feita no Ads Manager.
 - Como a parceria funciona, a função de Anunciante na página do Fortaleza deixa de ser urgente.
+- Atualização de 17/12: a usuária colocou a parceria pelo Ads Manager. Não criamos versões novas pela Windsor e os 12 anúncios originais seguem ligados.
+- Teste pela API (só para registro): `facebook_branded_content.sponsor_page_id = 164225050303615` passou no teste. `instagram_branded_content.sponsor_id` com 17952759714345557 deu erro, porque falta o ID real do @fortalezaec (o que começa com 1784…).
