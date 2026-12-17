@@ -41,3 +41,8 @@ Sympla 3673791: https://www.sympla.com.br/evento/seletiva-botafogo-experience---
   - Copy: Disney Cup 2027 / experiência. Título "Seu filho na Disney Cup 2027".
 - **Fora:** a arte com 50% de desconto (Academy) e o GOLEIRO "saiba mais na próxima página" (só faz sentido em carrossel). Sem carrossel, porque o FLEX não aceita.
 - Falta: "ativa" da usuária e a parceria com o Instagram do Botafogo (ela faz no Ads Manager).
+
+## 17/12: ATIVADO ("Ativa Bota")
+- Ligados: a campanha BOTA JAN 24/01, os 3 conjuntos FLEX e os 3 anúncios FLEX. R$55/dia, limite R$2.500.
+- Ritmo: R$55/dia até 15/01; de 16 a 23/01, ~R$110/dia + RMKT BOTA (propor no lembrete de 16/01).
+- Primeira leitura em 21/12, junto com Grêmio, Vasco Maceió e Fortaleza.

@@ -26,11 +26,11 @@
 | 14/12 (seg) | Régua: Cruzeiro, Sport, Coritiba, Bahia. Ligar RMKT Cruzeiro e (se aprovado) RMKT Coritiba. Sport: R$140/R$70 se vendendo |
 | 15/12 | Fla JAN: leitura do teste (R$30 por conjunto); cortar o que não vende; guardar verba p/ 16–22/01 |
 | 19–20/12 | Seletivas Coritiba, Bahia, Cruzeiro, Sport (campanhas terminam sozinhas) |
-| 21/12 | Grêmio, **Vasco Maceió** e **Fortaleza JAN**: 1ª leitura; cortar o pior |
+| 21/12 | Grêmio, **Vasco Maceió** e **Fortaleza JAN** e **Bota JAN**: 1ª leitura; cortar o pior |
 | ~25/12 | Bota JAN 24/01: subir (se verba + artes chegaram) |
 | 04/01 | Grêmio, Fla JAN e Vasco Maceió: 2ª leitura; planejar última semana |
 | ~10/01 | Tramandaí 31/01: criar campanha (Litoral Norte, públicos tipo Sinop) e tirar o Litoral Norte do ABERTO RS do Grêmio |
-| 16–22/01 | Fla JAN e **Fortaleza JAN** (24/01): última semana (reforço ~R$110/dia no Fortaleza) |
+| 16–22/01 | Fla JAN, **Fortaleza JAN** e **Bota JAN** (24/01): última semana (reforço ~R$110/dia no Fortaleza) |
 | 23/01 | Seletiva Fla JAN. 23–29/01: Grêmio última semana (+ RMKT se sobrar verba) |
 | 24/01 | Seletiva Bota JAN |
 | 30/01 | Seletiva Grêmio POA · 31/01 Tramandaí e **Vasco Maceió** (seletiva extra; Sympla em produção) |
