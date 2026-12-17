@@ -42,3 +42,8 @@ Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
 - Para ligar: campanha + 3 conjuntos + 9 anúncios (3 ARTES + 6 vídeos). Aguardando "ativa".
 - 17/12: APRESENTADORA subiu na 3ª tentativa: 2307946749768067. Anúncio VÍDEO APRESENTADORA (PAUSADO) nos 3 conjuntos:
   CIDADE 120252973508590675 · 1% 120252973511660675 · PAIS 120252973515540675. Total: 12 anúncios (3 ARTES + 9 vídeos).
+
+## 17/12: ATIVADO ("Ativa Fortaleza")
+- Ligados: campanha FORTALEZA JAN 24/01, os 3 conjuntos (R$20 + R$20 + R$15 = R$55/dia) e os 12 anúncios.
+- Ritmo: R$55/dia até 15/01; subir para ~R$110/dia de 16 a 23/01 (propor no lembrete de 16/01).
+- Leituras junto com os outros: 21/12 e 04/01.
