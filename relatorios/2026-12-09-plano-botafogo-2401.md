@@ -16,3 +16,14 @@ Sympla 3673791: https://www.sympla.com.br/evento/seletiva-botafogo-experience---
 
 - O DEZ 13/12 está caro em todos os públicos (rebaixamento; ver plano 2026-11-17).
 - Fla JAN (23/01, CFZ Recreio) e Bota JAN (24/01) caem no mesmo fim de semana, ambos no RJ.
+
+## 17/12: Estrutura criada (pausada), aguardando as artes
+- Verba confirmada: R$2.500 ("2.500"). Sympla 3673791.
+- Campanha **BOTA JAN 24/01** 120252973790550675: OUTCOME_SALES, limite R$2.500, conjuntos terminam em 24/01 07h.
+- Conjuntos (todos pausados, pixel PURCHASE, 7d clique/1d view, Advantage+, excluem COMPRADORES BOTAFOGO 180D):
+  - QUALIFICADO: 1% VIAJANTES + LOCAIS + ALTO VALOR + PAIS, 120252973812570675, **R$25**. Bairros nobres do RJ, Icaraí e 45 locais do BOTA OUT/NOV (escolas, shoppings, condomínios). Sem Maracanã e sem a escola de Brasília.
+  - ESTADO HOMENS 18+, 120252973813050675, **R$20**. RJ inteiro (o melhor público do NOV, R$75).
+  - COMPRADORES SYMPLA, 120252973813350675, **R$10**. Público aberto/quente, não qualificado (R$77 no NOV).
+- Total R$55/dia até 15/01; de 16 a 23/01, ~R$110/dia + RMKT BOTA.
+- Copy: experiência internacional (sem "Alvinegro de coração"). Nunca usar as artes de 50% de desconto.
+- Falta: artes/vídeos e o destino da viagem.
