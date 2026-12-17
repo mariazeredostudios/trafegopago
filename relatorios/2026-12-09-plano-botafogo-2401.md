@@ -27,3 +27,17 @@ Sympla 3673791: https://www.sympla.com.br/evento/seletiva-botafogo-experience---
 - Total R$55/dia até 15/01; de 16 a 23/01, ~R$110/dia + RMKT BOTA.
 - Copy: experiência internacional (sem "Alvinegro de coração"). Nunca usar as artes de 50% de desconto.
 - Falta: artes/vídeos e o destino da viagem.
+
+## 17/12: Refeito em FLEX ("apagar e faz os anúncios flex")
+- **Apagados:** os 3 conjuntos comuns (120252973812570675, 120252973813050675, 120252973813350675) e os 9 anúncios pausados que estavam neles.
+- **Novos conjuntos FLEX** (pausados, mesmos públicos, verbas e exclusões):
+  - QUALIFICADO: 1% VIAJANTES + LOCAIS + ALTO VALOR + PAIS - FLEX, 120252973913960675, R$25. Anúncio 120252973916070675.
+  - ESTADO HOMENS 18+ - FLEX, 120252973914280675, R$20. Anúncio 120252973916540675.
+  - COMPRADORES SYMPLA - FLEX, 120252973914890675, R$10. Anúncio 120252973917650675.
+- **Anúncio "BOTA JAN - FLEX (8 ARTES + 2 VÍDEOS)"**, pela página iesports:
+  - Artes 4:5: DISNEY CUP, NÃO É SELETIVA PRA BASE, NILTON SANTOS, UM PASSO DO SONHO.
+  - Artes 1:1: CONVOCA, PROGRAMA, DISNEY (garotos), NILTON SANTOS.
+  - Vídeos: COMO É A VIAGEM (1606639181510417) e NILTON SANTOS (1926429551852928).
+  - Copy: Disney Cup 2027 / experiência. Título "Seu filho na Disney Cup 2027".
+- **Fora:** a arte com 50% de desconto (Academy) e o GOLEIRO "saiba mais na próxima página" (só faz sentido em carrossel). Sem carrossel, porque o FLEX não aceita.
+- Falta: "ativa" da usuária e a parceria com o Instagram do Botafogo (ela faz no Ads Manager).
