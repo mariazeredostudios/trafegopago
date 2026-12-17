@@ -33,3 +33,10 @@ Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
 - **ARTES** (carrossel 4:5: Espanha → Catalunya → Rumo ao sonho → Programa) criado nos 3 conjuntos: 120252973419070675 · 120252973420540675 · 120252973422080675.
 - ⚠️ Página do Fortaleza (164225050303615) **recusou**: a conta perdeu a função de Anunciante. Anúncios saem pela página iesports até o Fortaleza devolver o acesso.
 - 3 vídeos recebidos (56 s, 28 s e 24 s, 9:16: apresentadora no CT, treinador Rafael Fialho, recap da 1ª seletiva). Para subir: links Dropbox/Drive.
+- 17/12: vídeos: TREINADOR 1671484994756583 (capa 8e742569…), RECAP 1ª SELETIVA 1725319665865310 (capa 38c5fbc2…).
+  APRESENTADORA (IMG_9780, 150 MB): envio estourou o tempo 2× (capa c9492c5a… já na conta) → tentar de novo/arquivo menor.
+- Anúncios de vídeo criados (PAUSADOS), 2 por conjunto:
+  CIDADE_18A44: TREINADOR 120252973475870675 · RECAP 120252973476950675;
+  1% DOS VIAJANTES: TREINADOR 120252973477680675 · RECAP 120252973477780675;
+  PAIS + ALTO VALOR: TREINADOR 120252973478570675 · RECAP 120252973479050675.
+- Para ligar: campanha + 3 conjuntos + 9 anúncios (3 ARTES + 6 vídeos). Aguardando "ativa".
