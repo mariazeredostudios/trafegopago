@@ -55,3 +55,9 @@ Data, link do Sympla, verba, artes/vídeos e se há post collab novo.
 - Como a parceria funciona, a função de Anunciante na página do Fortaleza deixa de ser urgente.
 - Atualização de 17/12: a usuária colocou a parceria pelo Ads Manager. Não criamos versões novas pela Windsor e os 12 anúncios originais seguem ligados.
 - Teste pela API (só para registro): `facebook_branded_content.sponsor_page_id = 164225050303615` passou no teste. `instagram_branded_content.sponsor_id` com 17952759714345557 deu erro, porque falta o ID real do @fortalezaec (o que começa com 1784…).
+
+## 28/12: pausado o CIDADE_18A44 (pedido da usuária: "Fortaleza pausar o mais caro")
+- Até 28/12: 1% DOS VIAJANTES R$216 / 10 vendas (R$22); PAIS + ALTO VALOR R$161 / 4 (R$40);
+  **CIDADE_18A44 R$217 / 2 (R$108) → PAUSADO** (120252973310630675).
+- Total da campanha: R$595, 16 vendas (R$37). Orçamento ativo agora: R$35/dia (1% R$20 + PAIS R$15).
+- Proposto: 1% para R$25 e PAIS para R$20 (R$45/dia), para não acumular verba demais na última semana.
