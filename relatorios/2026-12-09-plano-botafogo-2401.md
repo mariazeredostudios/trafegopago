@@ -53,7 +53,7 @@ Sympla 3673791: https://www.sympla.com.br/evento/seletiva-botafogo-experience---
 - Histórico: ESTADO 18+ (ago) R$3.112 / 55 (R$57); ABERTO interesse Botafogo (ago + dez) R$937 / 11 (R$85);
   COMPRADORES SYMPLA (nov) R$507 / 6 (R$85).
 - **PAUSADO:** QUALIFICADO: 1% VIAJANTES + LOCAIS + ALTO VALOR + PAIS - FLEX (120252973913960675).
-- **Criado (pausado, aguardando ok para ativar):** ABERTO BOTA (RJ + INTERESSE BOTAFOGO) - FLEX 120253092854860675, R$25/dia,
+- **Criado e ATIVADO em 28/12 ("Ativa os dois"):** ABERTO BOTA (RJ + INTERESSE BOTAFOGO) - FLEX 120253092854860675, R$25/dia,
   RJ estado, 18–65, interesse Botafogo de Futebol e Regatas, Advantage+, exclui COMPRADORES BOTAFOGO 180D.
   Anúncio BOTA JAN - FLEX (8 ARTES + 2 VÍDEOS) 120253092873670675.
 - Ficam 3: ESTADO HOMENS 18+ (R$20) + COMPRADORES SYMPLA (R$10) + ABERTO BOTA (R$25) = R$55/dia.
