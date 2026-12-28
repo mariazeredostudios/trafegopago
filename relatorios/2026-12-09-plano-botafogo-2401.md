@@ -46,3 +46,14 @@ Sympla 3673791: https://www.sympla.com.br/evento/seletiva-botafogo-experience---
 - Ligados: a campanha BOTA JAN 24/01, os 3 conjuntos FLEX e os 3 anúncios FLEX. R$55/dia, limite R$2.500.
 - Ritmo: R$55/dia até 15/01; de 16 a 23/01, ~R$110/dia + RMKT BOTA (propor no lembrete de 16/01).
 - Primeira leitura em 21/12, junto com Grêmio, Vasco Maceió e Fortaleza.
+
+## 28/12: só 3 públicos (pedido da usuária: "Botafogo só quero 3 públicos, então vê quais melhores")
+- Até 28/12 (pixel): QUALIFICADO R$269 / 1; ESTADO HOMENS 18+ R$219 / 1 (23 checkouts); COMPRADORES SYMPLA R$109 / 1.
+  Checkout → venda de 8% (histórico do Bota ~17%): conferir o Sympla 3673791 (pixel pendente).
+- Histórico: ESTADO 18+ (ago) R$3.112 / 55 (R$57); ABERTO interesse Botafogo (ago + dez) R$937 / 11 (R$85);
+  COMPRADORES SYMPLA (nov) R$507 / 6 (R$85).
+- **PAUSADO:** QUALIFICADO: 1% VIAJANTES + LOCAIS + ALTO VALOR + PAIS - FLEX (120252973913960675).
+- **Criado (pausado, aguardando ok para ativar):** ABERTO BOTA (RJ + INTERESSE BOTAFOGO) - FLEX 120253092854860675, R$25/dia,
+  RJ estado, 18–65, interesse Botafogo de Futebol e Regatas, Advantage+, exclui COMPRADORES BOTAFOGO 180D.
+  Anúncio BOTA JAN - FLEX (8 ARTES + 2 VÍDEOS) 120253092873670675.
+- Ficam 3: ESTADO HOMENS 18+ (R$20) + COMPRADORES SYMPLA (R$10) + ABERTO BOTA (R$25) = R$55/dia.

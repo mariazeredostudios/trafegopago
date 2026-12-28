@@ -98,3 +98,11 @@ Se um ficar caro, troca só aquele por outro do mesmo tipo.
   HIGH-FIVE 120252973216380675 · PROGRAMA 120252973223610675 · DOIS JOGADORES 120252973229080675 ·
   RODA COM TREINADOR 120252973231220675 · DOIS MENINOS 120252973235920675.
 - ABERTO agora: CARROSSEL + 5 artes (6 anúncios), R$20/dia. Leitura em 21/12.
+
+## 28/12: público do Fortaleza copiado (pedido da usuária: "vê algum público de Fortaleza que deu certo e copia p Vasco Maceió")
+- Até 28/12: QUALIFICADO PAIS + ALTO VALOR R$458 / 2; ABERTO FLEX R$322 / 0 → **PAUSADO** (120252878549670675).
+- Fortaleza JAN: MELHOR PUBLICO - 1% DOS VIAJANTES R$216 / 10 vendas (R$22), praça do Nordeste.
+- **Criado (pausado, aguardando ok para ativar):** QUALIFICADO: 1% DOS VIAJANTES (FORTALEZA JAN) MACEIÓ+40 - FLEX
+  120253092855550675, R$20/dia: COMPRADORES VIAGENS GERAL + Semelhante 1%, Maceió +40 km, 18–65, Advantage+.
+  Anúncio VASCO MACEIÓ - FLEXÍVEL (COPY QUALIFICADO) 120253092875320675 (8 artes + 2 vídeos, copy com Aldebaran).
+- Ficam: QUALIFICADO PAIS + ALTO VALOR (R$30) + 1% DOS VIAJANTES (R$20) = R$50/dia. Sem público aberto por enquanto.
