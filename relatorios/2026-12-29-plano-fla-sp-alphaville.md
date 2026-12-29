@@ -35,3 +35,8 @@ Mesma praça do Palmeiras SP: São Paulo + 40 km (cobre Barueri/Alphaville). FLE
 ## 29/12: vídeo incluído
 - FLA SP - VIDEO APRESENTADORA (4648144755423129, capa 6c359260…) nos 3 anúncios via update_ad (7 artes + 1 vídeo).
 - Falta: limite R$2.500 e ativação (aguardando "ativa").
+
+## 29/12: ATIVADO ("ativa")
+- Limite R$2.500 ✅; campanha, 3 conjuntos (R$30 + R$20 + R$25 = R$75/dia) e 3 anúncios ativos. Término 24/01 às 07h.
+- Primeira leitura no lembrete de 04/01 (R$100 sem venda → cortar). Última semana (17/01): subir para ~R$150/dia.
+- Usuária avisada: corrigir "2026" na descrição do Sympla e pôr o pixel no evento 3684922.
