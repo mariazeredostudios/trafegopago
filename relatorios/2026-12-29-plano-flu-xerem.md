@@ -37,3 +37,7 @@ Sympla não cita competição/destino: copy fala só "competição internacional
   - PAIS + INTERCÂMBIO: 120253111785680675, 120253111786530675, 120253111828590675, 120253111835280675.
   - ABERTO RJ + FLU + FUTEBOL: 120253111788730675, 120253111789380675, 120253111836670675, 120253111836920675.
 - Falta: limite de R$2.500 na campanha e ativação (aguardando "ativa").
+
+## 29/12: ATIVADO ("Ativa o Flu")
+- Limite de gasto R$2.500 aplicado; campanha, 3 conjuntos (R$20 cada = R$60/dia) e 12 anúncios ativos.
+- Primeira leitura ~01/01. Pendências: pixel 8699470433453828 no Sympla 3688746; parceria com o IG do Fluminense.
