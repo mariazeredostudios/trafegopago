@@ -28,3 +28,7 @@
 - Ritmo: R$75/dia até 23/01 (~R$1.875); última semana com o saldo (~R$90/dia). Régua: segunda 25/01.
 - Copies sem dia da semana (o Sympla diz sábado; a data é domingo).
 - Pendente: limite R$2.500, ativação. Pixel no Sympla 3688599. Vídeo, se houver.
+
+## 29/12: ATIVADO ("Ativa o Bahia")
+- Limite R$2.500 ✅; campanha, 3 conjuntos (R$30 + R$20 + R$25 = R$75/dia) e 3 anúncios ativos. Término 31/01 às 07h.
+- Primeira leitura no lembrete de 04/01. Última semana no lembrete de 23/01. Régua 25/01.
