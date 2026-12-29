@@ -31,3 +31,7 @@ Mesma praça do Palmeiras SP: São Paulo + 40 km (cobre Barueri/Alphaville). FLE
 - Ritmo: R$75/dia de 30/12 a 17/01 (~R$1.425); ~R$150/dia de 18 a 23/01. Régua: segunda 18/01.
 - Copies sem corações. Fala em "profissionais do Flamengo EF" (como nas artes), não "base do Flamengo".
 - Pendente: vídeo (link), limite R$2.500, ativação. Pixel no Sympla 3684922.
+
+## 29/12: vídeo incluído
+- FLA SP - VIDEO APRESENTADORA (4648144755423129, capa 6c359260…) nos 3 anúncios via update_ad (7 artes + 1 vídeo).
+- Falta: limite R$2.500 e ativação (aguardando "ativa").
