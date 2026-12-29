@@ -29,3 +29,11 @@ Sympla não cita competição/destino: copy fala só "competição internacional
 - Ritmo: R$60/dia de 30/12 a 23/01 (≈R$1.500) e ~R$140/dia de 24 a 30/01 (≈R$980). Total ≈ R$2.480.
 - Régua: segunda da última semana = 25/01 (35 → ~70; 40–45 → ~80).
 - Concorrência no RJ: Fla JAN (até 23/01) e Bota JAN (até 24/01). A última semana do Flu fica sem eles.
+
+## 29/12: anúncios criados (12, todos pausados)
+- Vídeos: REPRESENTAR (1938269424023065, capa e703e6ff…, 41s) e CAMISA DO FLU (1171119948855734, capa 340e171e…, 37s), 9:16.
+- Por conjunto: CARROSSEL, ARTES, VÍDEO REPRESENTAR, VÍDEO CAMISA DO FLU.
+  - PAIS + VIAJANTES: 120253111782490675, 120253111783510675, 120253111825150675, 120253111825770675.
+  - PAIS + INTERCÂMBIO: 120253111785680675, 120253111786530675, 120253111828590675, 120253111835280675.
+  - ABERTO RJ + FLU + FUTEBOL: 120253111788730675, 120253111789380675, 120253111836670675, 120253111836920675.
+- Falta: limite de R$2.500 na campanha e ativação (aguardando "ativa").
